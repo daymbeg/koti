@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updatedAt": "2026-12-07T22:17:51.428Z",
+  "updatedAt": "2026-12-07T22:21:03.640Z",
   "maxSavedListings": 10,
   "finance": {
     "downPayment": 40000,
@@ -2161,6 +2161,290 @@
       "analysis": {
         "category_scores": {
           "apartment_quality": {
+            "reason": "Köşe daire, çift banyo, sauna, camlı teras/balkon, orman manzarası ve tavan arası genişleme potansiyeli güçlü; indüksiyon ocak arızası ve çatlak fayans eksi.",
+            "score": 78
+          },
+          "financial_value": {
+            "reason": "Helsinki'de 2016 yapımı 78 m² rivitalo için 275.000 € makul ancak 520,36 € aylık toplam aidat ve ayrı satılan otopark hissesi toplam maliyeti yukarı çekiyor.",
+            "score": 70
+          },
+          "neighborhood": {
+            "reason": "Alppikylä kendi içinde düzenli olsa da hemen dibindeki Jakomäki'nin ağır sosyal konut profili ve Tattarisuo sanayi bölgesi algıyı ve likiditeyi zayıflatıyor.",
+            "score": 52
+          },
+          "plot_ownership": {
+            "reason": "Belediye kiralık arsasının 2075'e kadar sürmesi güven verici ama her ay 130,36 € ek kira yükü yaratıyor.",
+            "score": 64
+          },
+          "renovations_building": {
+            "reason": "2016 yapımı olması büyük tadilat riskini ortadan kaldırıyor; fakat A3'teki geçmiş su hasarı ve bu dairedeki çatlak banyo fayansı kontrol gerektiriyor.",
+            "score": 82
+          },
+          "transit_helsinki": {
+            "reason": "Raylı sistem (tren/metro) yürüme mesafesinde yok; sadece otobüsle ~35-40 dakikada merkeze gidilebiliyor (AB zonu).",
+            "score": 58
+          }
+        },
+        "financials": {
+          "area_sqm": 78,
+          "debt_free_price_eur": 275000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "3.526 €/m² fiyat Helsinki'de 2016 yapımı bir rivitalo için makul görünse de aylık 520,36 € toplam aidat (390 € bakım + 130,36 € arsa kirası) ve 2 kişi için 44 € su avansı ile aylık sabit yük yüksek. Fiyat zaten 285.000 €'dan 275.000 €'ya indirilmiş; -%8 pazarlık hedefi (253.000 €) agresif olsa da lokasyonun zayıflıkları, bakımın sakinlere ait olması ve dairedeki kusurlar öne sürülerek 255.000–260.000 € bandında anlaşmak gerçekçi.",
+          "hoitovastike_eur": 390,
+          "housing_loan_eur": 0,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Otopark yerleri ayrı hisse (osake) olarak satılıyor; fiyata dahil değil ve bedeli belirtilmemiş.",
+          "plot_rent_included_in_hoitovastike": false,
+          "plot_rent_monthly_eur": 130.36,
+          "rahoitusvastike_eur": 0,
+          "sales_price_eur": 275000,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 22,
+          "water_included": false
+        },
+        "finnish_checks": {
+          "building_units_count": null,
+          "company_rental_income": "Yok / Belirtilmemiş",
+          "ev_charging_and_parking": "Otopark yerleri ayrı hisse (osake) olarak satılıyor, fiyata dahil değil. 2020'de EV şarj etüdü (Greenele Oy) yapılmış ama kurulum yapıldığına dair bilgi yok.",
+          "hitas_or_restricted": "no",
+          "lunastuslauseke": "no",
+          "nearby_construction_risk": "Alppikylä yoğun yapılaşan bir bölge olsa da bu dairenin terası koruma altındaki orman/çam ağaçlarına (suojellut alppimännyt) baktığı için önünün kapanma riski düşük.",
+          "putki_method": "Gerekmiyor",
+          "structural_notes": "2016 yapımı beşik/sac çatılı (harjakatto/pelti) bina; valesokkeli, düz çatı veya asbest riski yok. Ancak alt kat banyoda bir fayans çatlak olduğu belirtilmiş — 2021'de A3'te su hasarı yaşandığı da düşünüldüğünde çatlak fayansın altındaki su yalıtımı (vesieristys) mutlaka kontrol edilmeli.",
+          "structural_risk": "low",
+          "yhtiolaina_notes": "Dairenin site borcu payı 0 €. Ancak sitede 2.033.500 € ipotek (kiinnitykset) bulunuyor ve yönetim kuruluna 2 aylık ek aidat toplama yetkisi verilmiş; mali tablolar incelenmeli.",
+          "yhtiolaina_risk": "low"
+        },
+        "maintenance": {
+          "company_name": "Yok (Isännöinti: CasaRoad Finland Oy)",
+          "details": "İlanda bakımın doğrudan sakinler (Asukkaat) tarafından yapıldığı belirtiliyor. Kar küreme (lumityöt), çim/çit bakımı ve ortak alan temizliği tamamen ev sahiplerinin sırtında; kar küremekle uğraşmak istemeyen alıcı için doğrudan eleyici bir dezavantaj.",
+          "label": "Asukkaat (Bakım şirketi YOK — sakinler yapıyor)",
+          "type": "osakkaat"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Alppikylä özelinde bütçe odaklı genç çiftler ve çocuklu aileler yaşar. Ancak hemen bitişikteki Jakomäki'de Heka sosyal konut oranı çok yüksektir; bölgedeki Kankarepuisto okulu Helsinki ortalamasında zayıf algılanır ve yüksek göçmen/düşük gelir yoğunluğuna sahiptir.",
+          "negatives": [
+            "Jakomäki'ye ve Tattarisuo sanayi bölgesine doğrudan komşu olması",
+            "Raylı sistemden (tren/metro) tamamen kopuk olması",
+            "Yakın çevredeki devlet okullarının yerel algısının zayıf olması"
+          ],
+          "positives": [
+            "Köşe daire (päätyasunto) olması ve arka terasın doğrudan koruma altındaki ormanlık alana bakması",
+            "Lidl (487 m) ve kreşin (92 m) hemen yürüme mesafesinde olması"
+          ],
+          "resale_liquidity": "Orta-düşük. Modern ve uygun fiyatlı rivitalo arayan ailelere hitap eder ama Jakomäki yakınlığı, kiralık arsa, otoparkın ayrı satılması ve raylı sistem olmaması nedeniyle satarken alıcı havuzu daralır.",
+          "safety_vibe": "Alppikylä'nın kendi sokakları akşamları sakin ve aile ağırlıklıdır. Ancak 600–900 metre mesafedeki Jakomäki merkezi (ostari) çevresinde akşamları alkol/madde kullanımı ve huzursuzluk yaygındır.",
+          "unfiltered_verdict": "Alppikylä kendi içinde 2010'larda inşa edilmiş renkli, düzenli ve genç ailelerin tercih ettiği yeni bir rivitalo cebi olsa da coğrafi olarak iki zorlu komşu arasında sıkışmış durumda: hemen dibinde Helsinki'nin en yüksek sosyal konut yoğunluğuna ve sorunlu imajına sahip Jakomäki, diğer yanında ise Tattarisuo sanayi/oto tamir bölgesi ve E75 (Lahdenväylä) otoyolu var. Günlük alışveriş ve sağlık hizmetleri için Jakomäki'ye bağımlısınız. Evin kendi sokağı ve ormana bakan arka cephesi sakin olsa da, adresin piyasa algısı ve raylı sistem eksikliği değer artışını sürekli baskılar."
+        },
+        "plot": {
+          "details": "Helsinki Belediyesi'ne ait kiralık arsa, sözleşme 31.12.2075'te bitiyor. Kısa veya orta vadede ani kira patlaması riski yok ancak her ay 130,36 € (yıllık enflasyona endeksli) ek sabit gider yaratıyor.",
+          "lease_end_year": 2075,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "vuokra",
+          "type_label": "Vuokratontti (Helsinki Belediyesi kiralık arsası)"
+        },
+        "property": {
+          "address": "Alppikylänkatu 6 B",
+          "area_sqm": 78,
+          "build_year": 2016,
+          "building_type": "Rivitalo",
+          "city": "Helsinki",
+          "condition_label": "İyi",
+          "district": "Alppikylä, Suurmetsä",
+          "energy_class": "C2013 (12.05.2026'da süresi dolmuş)",
+          "floor": "1-2/2 (İki katlı köşe daire, asansör yok)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": true,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00770",
+          "rooms_layout": "3h + k + s + parv. + piha",
+          "title": "3h+k+s+parv.+piha, Alppikylä (Rivitalo)"
+        },
+        "pros": [
+          "2016 yapımı genç bina, uzun yıllar büyük tadilat (putkiremontti vb.) riski yok",
+          "Köşe daire (päätyasunto), her iki katta banyo, sauna ve batıya bakan camlı balkon/teras",
+          "Arka bahçeden koruma altındaki ormanlık alana bakan nadir manzara ve tavan arası genişleme potansiyeli",
+          "Önalım hakkı (lunastuslauseke) veya Hitas fiyat kısıtlaması yok"
+        ],
+        "questions_to_ask": [
+          "Bu daireyle birlikte satılık bir otopark hissesi (autopaikkaosake) var mı, fiyatı nedir ve elektrikli araç şarjı (lataus) aktif mi?",
+          "Alt kat banyodaki çatlak fayansın altında nem/su yalıtımı (vesieristys) hasarı olup olmadığı ölçüldü mü ve 2021'deki A3 su hasarının sebebi yapısal mıydı?",
+          "Bakım sakinlere (Asukkaat) ait olduğuna göre kışın kar küreme (lumityöt) nöbet sistemi nasıl işliyor ve dışarıdan hizmet alma planı var mı?"
+        ],
+        "red_flags": [
+          "Bakım şirketi (huoltoyhtiö) YOK: Kar küreme (lumityöt) ve bina bakımı tamamen sakinlere (Asukkaat) ait",
+          "Tek tren/metro ile merkeze ulaşım yok: Yürüme mesafesinde raylı sistem bulunmuyor, sadece otobüs var",
+          "Otopark yeri fiyata dahil değil, ayrı hisse (osake) olarak satılıyor — ek bütçe ve müsaitlik belirsiz",
+          "Alt kat banyoda çatlak fayans (su yalıtımı riski) ve indüksiyon ocağın sağ alt gözünde arıza mevcut",
+          "Hemen komşu Jakomäki bölgesinin yüksek sosyal konut yoğunluğu ve zayıf çevre/okul algısı"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2022'de cephe kontrolleri ve balkon dış kapı onarımları yapıldı.",
+            "status": "done",
+            "year": "2022"
+          },
+          "overall_risk": "low",
+          "putkiremontti": {
+            "note": "2016 yapımı yeni bina, boru tadilatı (putkiremontti) uzun yıllar gerekmiyor.",
+            "status": "not_needed",
+            "year": null
+          },
+          "roof": {
+            "note": "2024'te çatı kontrolü, kusur giderimi ve kar tutucu montajı; 2025'te oluk onarımı yapıldı.",
+            "status": "done",
+            "year": "2024"
+          },
+          "summary": "2016 yapımı genç bir bina olduğu için önümüzdeki 20-30 yılda büyük tesisat veya cephe tadilatı beklenmiyor. Ancak 2021'de A3 dairesinde su hasarı yaşanmış olması ve 2025-2027 planında ıslak hacim/gider kontrollerinin yer alması dikkatle incelenmeli.",
+          "upcoming_major": [
+            "2025-2026: Islak hacim silikon/derz ve su armatürleri kontrolü, bina durum değerlendirmesi (PTS)",
+            "2025-2027: Banyo yer süzgeçleri ve giderlerin kameralı kontrolü"
+          ],
+          "windows_doors": {
+            "note": "2016 yapımı, yenileme gerekmiyor.",
+            "status": "not_needed",
+            "year": null
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "is_direct_train": false,
+          "minutes_to_rautatientori": 35,
+          "primary_lines": "Otobüs 75 (direkt Rautatientori) veya otobüs + Puistola/Malmi banliyö treni",
+          "rail_type": "bus_only",
+          "station_name": "Tattarisuontie / Suurmetsäntie otobüs durağı (En yakın tren: Puistola ~3 km)",
+          "summary": "Tek trenle (0 aktarma) merkeze ulaşım kriterini KARŞILAMIYOR. Yürüme mesafesinde tren veya metro yok; 4 dakika yürüyüşle 75 numaralı otobüse binip trafik durumuna göre yaklaşık 35-40 dakikada Rautatientori'ye gidilebilir veya otobüsle Puistola/Malmi trenine aktarma yapılabilir. HSL AB bilet bölgesinde.",
+          "transfers": 0,
+          "walking_minutes": 4
+        },
+        "verdict_summary": "Alıcının iki temel kriterini (bakım şirketi olması ve tek trenle merkeze ulaşım) doğrudan ihlal ettiği için bu ev güçlü bir aday değil. Yine de modern rivitalo ve orman manzarası cazip geliyorsa, kar küreme yükü ve dairedeki kusurlar nedeniyle 255.000 € civarından sert pazarlık edilmeli ve otopark hissesinin durumu netleştirilmeden teklif verilmemeli."
+      },
+      "analyzedAt": "2026-12-07T22:21:03.578Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": null,
+        "bankLoanAmount": 213000,
+        "debtFreePrice": 253000,
+        "discountAmountEur": 22000,
+        "discountPct": 8,
+        "effectiveDownPayment": 40000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 130,
+        "hoitovastike": 390,
+        "hoitovastikePerSqm": 5,
+        "housingLoan": 0,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 275000,
+        "listPricePerSqm": 3526,
+        "listSalesPrice": 275000,
+        "listTotalMonthlyCost": 1620,
+        "monthlySavingsFromNegotiation": 99,
+        "mortgageMonthly": 956,
+        "mortgageStressMonthly": 1143,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 40000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 8
+        },
+        "plotRentIncluded": false,
+        "plotRentRaw": 130,
+        "pricePerSqm": 3244,
+        "rahoitusvastike": 0,
+        "salesPrice": 253000,
+        "totalCashNeeded": 43795,
+        "totalInterestPaid": 131327,
+        "totalMonthlyCost": 1521,
+        "totalMonthlyCostStress": 1708,
+        "totalVastikeAndRunning": 564,
+        "transferTaxEur": 3795,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 44
+      },
+      "createdAt": "2026-12-07T22:21:03.585Z",
+      "id": "home_1796682063585_mygro5",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/197/2646197/0e76b9541118d347871c0e0e51d244c4/340e4fac4d2f962180d0f984487dabd7/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/80518833",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+s+parv.+piha, Alppikylä (Rivitalo)",
+      "totalScore": 55,
+      "updatedAt": "2026-12-07T22:21:03.585Z",
+      "url": "https://www.etuovi.com/kohde/80518833?haku=M2630970634",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 9,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 22000,
+        "listDebtFreePrice": 275000,
+        "listSalesPrice": 275000,
+        "debtFreePrice": 253000,
+        "salesPrice": 253000,
+        "housingLoan": 0,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 213000,
+        "mortgageMonthly": 956,
+        "mortgageStressMonthly": 1143,
+        "hoitovastike": 390,
+        "rahoitusvastike": 0,
+        "waterMonthly": 44,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 130,
+        "plotRentRaw": 130,
+        "plotRentIncluded": false,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 564,
+        "totalMonthlyCost": 1521,
+        "listTotalMonthlyCost": 1620,
+        "monthlySavingsFromNegotiation": 99,
+        "totalMonthlyCostStress": 1708,
+        "altKeepCompanyLoanMonthly": null,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3795,
+        "totalCashNeeded": 43795,
+        "pricePerSqm": 3244,
+        "listPricePerSqm": 3526,
+        "hoitovastikePerSqm": 5,
+        "totalInterestPaid": 131327
+      },
+      "liveScore": 55,
+      "maint": {
+        "type": "osakkaat",
+        "penalty": 12,
+        "badgeText": "✕ Şirket Yok / Osakkaat (-12p)",
+        "pillClass": "pill-red",
+        "label": "Asukkaat (Bakım şirketi YOK — sakinler yapıyor)"
+      },
+      "transitMeta": {
+        "railType": "bus_only",
+        "badgeText": "🚌 Sadece Otobüs",
+        "pillClass": "pill-yellow",
+        "isDirectRail": false
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
             "reason": "Tek katlı plan, sauna ve geniş bahçe güzel ama dairenin hem yüzeyleri hem banyosu komple tadilat gerektiriyor.",
             "score": 45
           },
@@ -2385,7 +2669,7 @@
       "usedGoogleSearch": false,
       "userNotes": "",
       "userStatus": "new",
-      "rank": 9,
+      "rank": 10,
       "liveCosts": {
         "params": {
           "downPayment": 40000,
