@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#000000" />
+  <title>KotiSkor FI — Top 10 Evlerim</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #0c0c0e;
+      --elevated: #16161a;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f5f5f7;
+      --muted: #9ca3af;
+      --dim: #6b7280;
+      --accent: #38bdf8;
+      --green: #10b981;
+      --yellow: #f59e0b;
+      --orange: #f97316;
+      --red: #ef4444;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+      padding-bottom: env(safe-area-inset-bottom, 24px);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .hidden { display: none !important; }
+
+    .app { max-width: 720px; margin: 0 auto; padding: 14px 14px 40px; }
+
+    /* Header */
+    .header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff; font-weight: 800; font-size: 18px;
+      display: grid; place-items: center;
+      box-shadow: 0 3px 12px rgba(14,165,233,0.35);
+    }
+    .brand h1 { font-size: 17px; font-weight: 800; line-height: 1.15; }
+    .fi-tag {
+      font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 4px;
+      background: rgba(56,189,248,0.16); color: var(--accent); margin-left: 3px;
+    }
+    .meta-line { font-size: 11.5px; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid var(--border); background: var(--elevated); color: var(--text);
+      border-radius: 10px; padding: 8px 12px; font-weight: 600; font-size: 13px;
+      cursor: pointer; font-family: inherit;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #2563eb); border-color: transparent; color: #fff;
+    }
+
+    /* Info Strip */
+    .finance-strip {
+      background: rgba(56,189,248,0.1); border: 1px solid rgba(56,189,248,0.28);
+      border-radius: 10px; padding: 8px 12px; font-size: 12px; color: #bae6fd;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    /* Filter Chips */
+    .filter-row {
+      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .filter-chip {
+      flex-shrink: 0; font-size: 12.5px; font-weight: 600; padding: 6px 12px;
+      border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+      color: var(--muted); cursor: pointer;
+    }
+    .filter-chip.active {
+      background: var(--accent); color: #080f1d; border-color: transparent;
+    }
+
+    /* Listing Cards */
+    .list { display: flex; flex-direction: column; gap: 11px; }
+    .home-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 13px; cursor: pointer; transition: border-color 0.15s;
+    }
+    .home-card:active { transform: scale(0.99); }
+    .home-top { display: flex; gap: 11px; align-items: flex-start; }
+    .thumb-wrap { position: relative; flex-shrink: 0; }
+    .thumb {
+      width: 78px; height: 68px; border-radius: 10px; object-fit: cover;
+      background: var(--elevated); border: 1px solid var(--border);
+      display: grid; place-items: center; font-size: 24px;
+    }
+    .rank-tag {
+      position: absolute; top: -6px; left: -6px;
+      font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: #1e293b; color: #f8fafc; border: 1px solid rgba(255,255,255,0.2);
+    }
+    .rank-1 { background: #f59e0b; color: #080f1d; border-color: transparent; }
+    .rank-2 { background: #cbd5e1; color: #080f1d; border-color: transparent; }
+    .rank-3 { background: #d97706; color: #fff; border-color: transparent; }
+
+    .home-main { flex: 1; min-width: 0; }
+    .home-title { font-weight: 700; font-size: 15px; color: #fff; line-height: 1.25; }
+    .home-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .score-box {
+      flex-shrink: 0; width: 48px; height: 48px; border-radius: 12px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px; line-height: 1; border: 1.5px solid;
+    }
+    .score-box span { font-size: 9.5px; margin-top: 2px; }
+
+    .home-metrics {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border);
+    }
+    .metric-val { font-weight: 800; font-size: 15px; }
+    .metric-sub { font-size: 11.5px; color: var(--muted); }
+
+    .pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+    .pill {
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .pill-green { background: rgba(16,185,129,0.18); color: #6ee7b7; }
+    .pill-yellow { background: rgba(245,158,11,0.18); color: #fcd34d; }
+    .pill-red { background: rgba(239,68,68,0.18); color: #fca5a5; }
+    .pill-blue { background: rgba(56,189,248,0.18); color: #7dd3fc; }
+    .pill-gray { background: rgba(148,163,184,0.16); color: #cbd5e1; }
+
+    .note-preview {
+      margin-top: 8px; font-size: 12px; color: #fde68a;
+      background: rgba(245,158,11,0.1); padding: 5px 8px; border-radius: 8px;
+    }
+
+    /* Full-Screen Detail Sheet */
+    .sheet-overlay {
+      position: fixed; inset: 0; background: var(--bg); z-index: 50;
+      display: flex; flex-direction: column;
+    }
+    .sheet-head {
+      padding: 12px 14px; background: var(--card); border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-top: max(12px, env(safe-area-inset-top));
+    }
+    .sheet-body {
+      flex: 1; overflow-y: auto; padding: 14px 14px 48px;
+      max-width: 720px; width: 100%; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .section-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 13px;
+    }
+    .section-card h3 {
+      font-size: 14px; font-weight: 700; margin-bottom: 9px;
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    }
+    .kv-row {
+      display: flex; justify-content: space-between; gap: 10px;
+      padding: 5px 0; border-bottom: 1px dashed rgba(148,163,184,0.12); font-size: 13px;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-k { color: var(--muted); }
+    .kv-v { font-weight: 600; text-align: right; }
+
+    .unfiltered {
+      background: rgba(249,115,22,0.1); border-left: 3px solid var(--orange);
+      padding: 10px 11px; border-radius: 0 8px 8px 0; margin-bottom: 8px; font-size: 13.5px;
+    }
+    .bar-row { margin-bottom: 9px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 3px; }
+    .bar-track { height: 7px; background: var(--bg); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; }
+    .bar-reason { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+    .bullets { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    .bullets li { padding-left: 16px; position: relative; font-size: 13px; }
+    .bullets li::before { position: absolute; left: 0; font-weight: 800; }
+    .b-q li::before { content: '?'; color: var(--accent); }
+    .b-flag li::before { content: '!'; color: var(--red); }
+    .b-pro li::before { content: '✓'; color: var(--green); }
+    .b-con li::before { content: '✕'; color: var(--red); }
+
+    .empty {
+      text-align: center; padding: 48px 18px; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark">K</div>
+        <div>
+          <h1>KotiSkor <span class="fi-tag">FI</span></h1>
+          <div id="updatedLine" class="meta-line">Yükleniyor...</div>
+        </div>
+      </div>
+      <button id="btnRefresh" class="btn">↻ Yenile</button>
+    </header>
+
+    <div id="financeStrip" class="finance-strip hidden"></div>
+
+    <div class="filter-row" id="filterRow">
+      <button class="filter-chip active" data-filter="all">Tümü (Top 10)</button>
+      <button class="filter-chip" data-filter="favorite">★ Favori</button>
+      <button class="filter-chip" data-filter="visit">👁 Gezilecek</button>
+      <button class="filter-chip" data-filter="rail">🚆 Direkt Tren/Metro</button>
+      <button class="filter-chip" data-filter="oma">🗺️ Oma Tontti</button>
+    </div>
+
+    <main id="list" class="list"></main>
+    <div id="empty" class="empty hidden">
+      <div style="font-size:38px;margin-bottom:8px;">🏡</div>
+      <div style="font-weight:700;color:#fff;margin-bottom:4px;">Henüz senkronize edilmiş ev yok</div>
+      <div>PC'deki KotiSkor FI eklentisinden ev analiz ettiğinizde Top 10 otomatik buraya düşer.</div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Mobile Detail Sheet -->
+  <div id="sheetOverlay" class="sheet-overlay hidden">
+    <div class="sheet-head">
+      <button id="btnBack" class="btn">← Geri</button>
+      <div id="sheetTitle" style="font-weight:700;font-size:14px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></div>
+      <a id="sheetLink" class="btn btn-primary" href="#" target="_blank" rel="noopener">İlan ↗</a>
+    </div>
+    <div id="sheetBody" class="sheet-body"></div>
+  </div>
+
+  <script>
+    const CATEGORIES = [
+      { key: 'financial_value', label: 'Fiyat & Aylık Maliyet' },
+      { key: 'renovations_building', label: 'Tadilat & Bina Sağlığı' },
+      { key: 'plot_ownership', label: 'Arsa & Mülkiyet' },
+      { key: 'neighborhood', label: 'Mahalle (Filtresiz)' },
+      { key: 'transit_helsinki', label: 'Tek Tren / Metro Ulaşım' },
+      { key: 'apartment_quality', label: 'Daire & Yaşanabilirlik' }
+    ];
+    const STATUS_MAP = {
+      new: { label: 'İncelendi', cls: 'pill-gray' },
+      favorite: { label: '★ Favori', cls: 'pill-yellow' },
+      visit: { label: '👁 Gezilecek', cls: 'pill-blue' },
+      offer: { label: '🤝 Teklif', cls: 'pill-green' },
+      rejected: { label: 'Elendi', cls: 'pill-red' }
+    };
+
+    let payload = null;
+    let currentFilter = 'all';
+
+    const esc = (s) => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const eur = (n) => (n === null || n === undefined || Number.isNaN(Number(n)))
+      ? '—'
+      : new Intl.NumberFormat('fi-FI', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(Number(n));
+
+    function scoreColor(s) {
+      if (s >= 85) return { c: '#10b981', g: 'A+', l: 'Çok Güçlü Aday' };
+      if (s >= 75) return { c: '#22c55e', g: 'A', l: 'İyi Fırsat' };
+      if (s >= 65) return { c: '#84cc16', g: 'B', l: 'Pazarlıkla Değerlendir' };
+      if (s >= 52) return { c: '#f59e0b', g: 'C', l: 'Dikkatli Ol' };
+      if (s >= 38) return { c: '#f97316', g: 'D', l: 'Riskli' };
+      return { c: '#ef4444', g: 'F', l: 'Uzak Dur' };
+    }
+
+    function putkiBadge(putki) {
+      const st = putki?.status || 'unknown';
+      const yr = putki?.year ? ` (${putki.year})` : '';
+      if (st === 'done') return `<span class="pill pill-green">Putki ✓${esc(yr)}</span>`;
+      if (st === 'not_needed') return `<span class="pill pill-blue">Yeni Bina</span>`;
+      if (st === 'planned') return `<span class="pill pill-yellow">Putki Planlı${esc(yr)}</span>`;
+      if (st === 'needed_risk') return `<span class="pill pill-red">Putki ⚠ Risk</span>`;
+      return `<span class="pill pill-gray">Putki ?</span>`;
+    }
+
+    function plotBadge(plot) {
+      if (plot?.type === 'oma') return `<span class="pill pill-green">Oma tontti</span>`;
+      if (plot?.type === 'valinnainen_vuokra') return `<span class="pill pill-yellow">Valinnainen</span>`;
+      if (plot?.type === 'vuokra') return `<span class="pill pill-red">Vuokra${plot.lease_end_year ? ` (${esc(plot.lease_end_year)})` : ''}</span>`;
+      return `<span class="pill pill-gray">Arsa ?</span>`;
+    }
+
+    function renderList() {
+      const listEl = document.getElementById('list');
+      const emptyEl = document.getElementById('empty');
+      const all = payload?.listings || [];
+
+      const items = all.filter((i) => {
+        if (currentFilter === 'favorite') return i.userStatus === 'favorite';
+        if (currentFilter === 'visit') return i.userStatus === 'visit' || i.userStatus === 'offer';
+        if (currentFilter === 'rail') return Boolean(i.transitMeta?.isDirectRail);
+        if (currentFilter === 'oma') return i.analysis?.plot?.type === 'oma';
+        return true;
+      });
+
+      if (!items.length) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      listEl.innerHTML = items.map((item) => {
+        const a = item.analysis || {};
+        const p = a.property || {};
+        const c = item.liveCosts || item.costs || {};
+        const s = item.liveScore ?? item.totalScore ?? 0;
+        const sm = scoreColor(s);
+        const rank = item.rank || 0;
+        const rankCls = rank === 1 ? 'rank-1' : rank === 2 ? 'rank-2' : rank === 3 ? 'rank-3' : '';
+        const stInfo = STATUS_MAP[item.userStatus] || STATUS_MAP.new;
+
+        const sub = [p.district, p.city, p.rooms_layout, p.area_sqm ? `${p.area_sqm} m²` : '', p.build_year || ''].filter(Boolean).join(' • ');
+
+        return `
+          <article class="home-card" data-id="${esc(item.id)}">
+            <div class="home-top">
+              <div class="thumb-wrap">
+                ${item.imageUrl ? `<img class="thumb" src="${esc(item.imageUrl)}" alt="" loading="lazy" />` : `<div class="thumb">🏠</div>`}
+                ${rank ? `<span class="rank-tag ${rankCls}">#${rank}</span>` : ''}
+              </div>
+              <div class="home-main">
+                <div class="home-title">${esc(p.address || item.title || 'Ev İlanı')}</div>
+                <div class="home-sub">${esc(sub)}</div>
+              </div>
+              <div class="score-box" style="color:${sm.c};border-color:${sm.c};background:${sm.c}18">
+                ${s}<span>${sm.g}</span>
+              </div>
+            </div>
+
+            <div class="home-metrics">
+              <div>
+                <div class="metric-val">${eur(c.totalMonthlyCost)}<span style="font-size:11px;font-weight:500;color:#94a3b8">/ay</span></div>
+                <div class="metric-sub">Kredi ${eur(c.mortgageMonthly)} + Aidat ${eur(c.hoitovastike)}</div>
+              </div>
+              <div style="text-align:right">
+                <div class="metric-val">${eur(c.debtFreePrice)}</div>
+                <div class="metric-sub">${c.pricePerSqm ? `${eur(c.pricePerSqm)}/m²` : ''}${c.discountPct > 0 ? ` • -%${c.discountPct}` : ''}</div>
+              </div>
+            </div>
+
+            <div class="pills">
+              ${item.userStatus && item.userStatus !== 'new' ? `<span class="pill ${stInfo.cls}">${stInfo.label}</span>` : ''}
+              ${item.transitMeta ? `<span class="pill ${item.transitMeta.pillClass}">${esc(item.transitMeta.badgeText)}${a.transit?.walking_minutes != null ? ` (${a.transit.walking_minutes}dk 🚶)` : ''}</span>` : ''}
+              ${item.maint ? `<span class="pill ${item.maint.pillClass}">${esc(item.maint.badgeText)}</span>` : ''}
+              ${plotBadge(a.plot)}
+              ${putkiBadge(a.renovations?.putkiremontti)}
+            </div>
+
+            ${item.userNotes ? `<div class="note-preview">📝 ${esc(item.userNotes)}</div>` : ''}
+          </article>
+        `;
+      }).join('');
+
+      listEl.querySelectorAll('.home-card').forEach((card) => {
+        card.addEventListener('click', () => openDetail(card.dataset.id));
+      });
+    }
+
+    function openDetail(id) {
+      const item = (payload?.listings || []).find((x) => x.id === id);
+      if (!item) return;
+      const a = item.analysis || {};
+      const p = a.property || {};
+      const c = item.liveCosts || item.costs || {};
+      const s = item.liveScore ?? item.totalScore ?? 0;
+      const sm = scoreColor(s);
+      const fc = a.finnish_checks || {};
+
+      document.getElementById('sheetTitle').textContent = p.address || item.title || 'Detay';
+      document.getElementById('sheetLink').href = item.url || '#';
+
+      document.getElementById('sheetBody').innerHTML = `
+        <div class="section-card">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="score-box" style="width:56px;height:56px;font-size:21px;color:${sm.c};border-color:${sm.c};background:${sm.c}18">${s}<span>${sm.g}</span></div>
+            <div>
+              <div style="font-weight:800;font-size:15px;color:${sm.c}">#${item.rank || ''} ${sm.l}</div>
+              <div style="font-size:12.5px;color:#cbd5e1;margin-top:2px;">${esc(a.verdict_summary || '')}</div>
+            </div>
+          </div>
+          ${item.userNotes ? `<div class="note-preview" style="margin-top:10px;">📝 <strong>Notun:</strong> ${esc(item.userNotes)}</div>` : ''}
+        </div>
+
+        ${a.questions_to_ask?.length ? `
+          <div class="section-card">
+            <h3>❓ Ev Gezisinde (Näyttö) Sorulacaklar</h3>
+            <ul class="bullets b-q">${a.questions_to_ask.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>
+          </div>` : ''}
+
+        <div class="section-card">
+          <h3><span>💶 Pazarlıklı Aylık Maliyet</span><span style="color:#38bdf8">${eur(c.totalMonthlyCost)}/ay</span></h3>
+          ${c.discountPct > 0 ? `<div class="kv-row"><span class="kv-k">Liste Fiyatı (Velaton)</span><span class="kv-v" style="text-decoration:line-through;color:#94a3b8">${eur(c.listDebtFreePrice)}</span></div>` : ''}
+          <div class="kv-row"><span class="kv-k">Pazarlıklı Hedef (-%${c.discountPct || 0})</span><span class="kv-v" style="color:#6ee7b7">${eur(c.debtFreePrice)} (${eur(c.pricePerSqm)}/m²)</span></div>
+          <div class="kv-row"><span class="kv-k">Banka Kredisi (${eur(c.bankLoanAmount)})</span><span class="kv-v">${eur(c.mortgageMonthly)}/ay</span></div>
+          <div class="kv-row"><span class="kv-k">Hoitovastike (Aidat)</span><span class="kv-v">${eur(c.hoitovastike)}/ay ${c.hoitovastikePerSqm ? `(${c.hoitovastikePerSqm} €/m²)` : ''}</span></div>
+          <div class="kv-row"><span class="kv-k">Su (Vesimaksu)</span><span class="kv-v">${c.waterIncluded ? 'Dahil' : `${eur(c.waterMonthly)}/ay`}</span></div>
+          <div class="kv-row"><span class="kv-k">Stres Testi (+%1.5 faiz)</span><span class="kv-v" style="color:#fcd34d">${eur(c.totalMonthlyCostStress)}/ay</span></div>
+          <div class="kv-row"><span class="kv-k">Alım Vergisi + Peşinat (Gereken Nakit)</span><span class="kv-v">${eur(c.totalCashNeeded)}</span></div>
+        </div>
+
+        <div class="section-card">
+          <h3><span>🔥 Mahalle Gerçeği (Filtresiz)</span><span class="pill pill-gray">${esc(p.district || p.city || '')}</span></h3>
+          <div class="unfiltered">${esc(a.neighborhood?.unfiltered_verdict || '')}</div>
+          ${a.neighborhood?.safety_vibe ? `<p style="font-size:12.5px;margin-bottom:6px;"><strong>Güvenlik:</strong> ${esc(a.neighborhood.safety_vibe)}</p>` : ''}
+          ${a.neighborhood?.demographics_and_reputation ? `<p style="font-size:12.5px;margin-bottom:6px;"><strong>Profil:</strong> ${esc(a.neighborhood.demographics_and_reputation)}</p>` : ''}
+          ${a.neighborhood?.negatives?.length ? `<ul class="bullets b-con" style="margin-top:6px;">${a.neighborhood.negatives.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+        </div>
+
+        <div class="section-card">
+          <h3><span>🚆 Helsinki Merkez (Tren / Metro)</span>${item.transitMeta ? `<span class="pill ${item.transitMeta.pillClass}">${esc(item.transitMeta.badgeText)}</span>` : ''}</h3>
+          <div class="kv-row"><span class="kv-k">İstasyon &amp; Yürüyüş</span><span class="kv-v">${esc(a.transit?.station_name || '—')} (${a.transit?.walking_minutes ?? '—'} dk)</span></div>
+          <div class="kv-row"><span class="kv-k">Merkeze Süre / Bölge</span><span class="kv-v">${a.transit?.minutes_to_rautatientori ?? '—'} dk • ${esc(a.transit?.hsl_zone || '—')}</span></div>
+          <div class="kv-row"><span class="kv-k">Hatlar</span><span class="kv-v">${esc(a.transit?.primary_lines || '—')}</span></div>
+          ${a.transit?.summary ? `<p style="font-size:12.5px;color:#cbd5e1;margin-top:6px;">${esc(a.transit.summary)}</p>` : ''}
+        </div>
+
+        <div class="section-card">
+          <h3><span>🔧 Tadilatlar, Arsa &amp; Bakım Şirketi</span>${item.maint ? `<span class="pill ${item.maint.pillClass}">${esc(item.maint.badgeText)}</span>` : ''}</h3>
+          <div class="kv-row"><span class="kv-k">Putkiremontti</span><span class="kv-v">${putkiBadge(a.renovations?.putkiremontti)}</span></div>
+          <div class="kv-row"><span class="kv-k">Arsa (Tontti)</span><span class="kv-v">${plotBadge(a.plot)}</span></div>
+          <div class="kv-row"><span class="kv-k">Yapısal Risk (Valesokkeli/Asbest)</span><span class="kv-v">${esc(fc.structural_risk || '—')}</span></div>
+          <div class="kv-row"><span class="kv-k">Yhtiölaina / Site Büyüklüğü</span><span class="kv-v">${esc(fc.yhtiolaina_risk || '—')}${fc.building_units_count ? ` • ${fc.building_units_count} daire` : ''}</span></div>
+          <div class="kv-row"><span class="kv-k">Lunastus / Hitas</span><span class="kv-v">${fc.lunastuslauseke === 'yes' ? '⚠ Lunastus ' : ''}${fc.hitas_or_restricted === 'yes' ? '⚠ Hitas' : (fc.lunastuslauseke !== 'yes' ? 'Temiz / Belirsiz' : '')}</span></div>
+          ${a.renovations?.summary ? `<p style="font-size:12.5px;color:#cbd5e1;margin-top:6px;">${esc(a.renovations.summary)}</p>` : ''}
+        </div>
+
+        <div class="section-card">
+          <h3>📊 Kategori Skorları</h3>
+          ${CATEGORIES.map((cat) => {
+            const entry = a.category_scores?.[cat.key] || { score: 50, reason: '' };
+            let val = entry.score ?? 50;
+            if (cat.key === 'transit_helsinki' && item.transitMeta?.isDirectRail && (a.transit?.walking_minutes == null || a.transit.walking_minutes <= 15)) val = 100;
+            const m = scoreColor(val);
+            return `
+              <div class="bar-row">
+                <div class="bar-head"><strong>${cat.label}</strong><span style="color:${m.c};font-weight:700">${val}/100</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width:${val}%;background:${m.c}"></div></div>
+                ${entry.reason ? `<div class="bar-reason">${esc(entry.reason)}</div>` : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        ${a.red_flags?.length ? `
+          <div class="section-card">
+            <h3>🚩 Kırmızı Bayraklar</h3>
+            <ul class="bullets b-flag">${a.red_flags.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+          </div>` : ''}
+      `;
+
+      document.getElementById('sheetOverlay').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    document.getElementById('btnBack').addEventListener('click', () => {
+      document.getElementById('sheetOverlay').classList.add('hidden');
+      document.body.style.overflow = '';
+    });
+
+    document.querySelectorAll('.filter-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.filter-chip').forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        currentFilter = chip.dataset.filter;
+        renderList();
+      });
+    });
+
+    async function loadData() {
+      const updatedLine = document.getElementById('updatedLine');
+      updatedLine.textContent = 'Güncelleniyor...';
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        payload = await res.json();
+        const dt = payload.updatedAt
+          ? new Intl.DateTimeFormat('tr-TR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date(payload.updatedAt))
+          : '—';
+        updatedLine.textContent = `Top ${(payload.listings || []).length} Ev • Son güncelleme: ${dt}`;
+
+        const f = payload.finance || {};
+        const strip = document.getElementById('financeStrip');
+        strip.innerHTML = `<span>💶 ${eur(f.downPayment ?? 50000)} peşinat • ${f.loanYears ?? 30}y • %${f.interestRate ?? 3.5}</span><strong>${(f.negotiationDiscountPct ?? 7) > 0 ? `-%${f.negotiationDiscountPct ?? 7} pazarlık` : 'Liste fiyatı'}</strong>`;
+        strip.classList.remove('hidden');
+        renderList();
+      } catch (err) {
+        updatedLine.textContent = 'data.json bekleniyor...';
+        document.getElementById('empty').classList.remove('hidden');
+      }
+    }
+
+    document.getElementById('btnRefresh').addEventListener('click', loadData);
+    loadData();
+  </script>
+</body>
+</html>
