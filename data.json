@@ -1,0 +1,2448 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-07T22:17:39.886Z",
+  "maxSavedListings": 10,
+  "finance": {
+    "downPayment": 40000,
+    "loanYears": 30,
+    "interestRate": 3.5,
+    "householdSize": 2,
+    "negotiationDiscountPct": 8
+  },
+  "weights": {
+    "financial_value": 25,
+    "renovations_building": 20,
+    "plot_ownership": 15,
+    "neighborhood": 20,
+    "transit_helsinki": 15,
+    "apartment_quality": 5
+  },
+  "listings": [
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "65 m²'ye sığdırılmış işlevsel 3h plan, batı cepheli cam balkon ve yenilenmiş banyo artı. Ancak asansör olmaması, özel sauna bulunmaması, doğal havalandırma (painovoimainen) ve 'tyydyttävä' genel kondisyon puanı düşürüyor.",
+            "score": 66
+          },
+          "financial_value": {
+            "reason": "Oulunkylä AB zonunda, LVIS'i bitmiş ve kendi arsasında 3.523 €/m² fiyat rekabetçi. Hoitovastike makul, ancak kısa vadede yüksek rahoitusvastike nakit akışını zorluyor.",
+            "score": 78
+          },
+          "neighborhood": {
+            "reason": "Çıkmaz sokaktaki yeşil ve sakin konumu ile yüksek likiditesi çok iyi; puanı kıran tek unsur istasyon ve Ogeli AVM çevresindeki akşam huzursuzluğu.",
+            "score": 79
+          },
+          "plot_ownership": {
+            "reason": "Oma tontti (kendi arsası) olması uzun vadeli maliyet güvenliği açısından mükemmel; sadece başka bir siteyle ortak mülkiyetli olması nedeniyle hafif dikkat gerektiriyor.",
+            "score": 90
+          },
+          "renovations_building": {
+            "reason": "2016-2017 LVIS ve 2022-2023 drenaj tadilatları büyük riskleri elemiş. Ancak 2026-2030 arası kalorifer, cephe incelemesi ve balkon tadilatları ile 2010 yapımı düz çatı riski puanı kırıyor.",
+            "score": 74
+          },
+          "transit_helsinki": {
+            "reason": "AB zonunda, Rautatientori'ye tren veya direkt otobüsle ~21 dakikada ulaşım ve 600 m mesafede Raide-Jokeri 15 bağlantısı üst düzey.",
+            "score": 88
+          }
+        },
+        "financials": {
+          "area_sqm": 65,
+          "debt_free_price_eur": 229000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "3.523 €/m² borçsuz fiyat, LVIS tadilatı yapılmış ve kendi arsasında (oma tontti) bulunan bir Oulunkylä dairesi için piyasa koşullarında makul. Hoitovastike (5,54 €/m²) normal seviyede, ancak 14.370 €'luk site borcu için aylık 249,60 € rahoitusvastike nakit akışını kısa vadede zorluyor; alımda bu borç kapatılabilir. İlan zaten agresif fiyatlanmadığı için -%7 pazarlık hedefi (~213.000 €) biraz iddialı ama dairenin 'tyydyttävä' kondisyonu ve asansörsüz olması nedeniyle açılış teklifi olarak denenebilir; %4-5 indirim (~218.000-220.000 €) daha gerçekçi.",
+          "hoitovastike_eur": 360.25,
+          "housing_loan_eur": 14370.18,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "İlanda ücretsiz/boş park yerleri olduğu belirtilmiş, ancak kesin ücret ve sıra durumu teyit edilmeli.",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 249.6,
+          "sales_price_eur": 214629.82,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 19,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Belirtilmemiş (Kiinteistöhuolto)",
+          "details": "İlanda bina bakımının profesyonel bakım şirketi (Kiinteistöhuolto) tarafından yapıldığı belirtiliyor. Kar küreme (lumityöt), çim biçme ve genel bina bakımı ev sahiplerinin sorumluluğunda değil.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Ağırlıklı olarak orta gelirli Fin aileler, emekliler ve çiftler yaşıyor. Bölgede (özellikle istasyon ve Patola çevresinde) Heka sosyal konutları ve göçmen nüfus mevcut ancak Doğu Helsinki'deki kadar yoğun değil; okullar (Oulunkylän ala-aste ve yhteiskoulu) iyi bir üne sahip.",
+          "negatives": [
+            "Oulunkylä tren istasyonu ve Ogeli AVM çevresinde akşamları tipik banliyö huzursuzluğu ve alkol kullanımı görülüyor",
+            "Eski 1960-70'ler apartman dokusu ve yakındaki bazı kiralık/sosyal konut blokları nedeniyle estetik olarak lüks bir semt değil"
+          ],
+          "positives": [
+            "Çıkmaz sokak üzerinde, yeşil ve gürültüsüz mikrolokasyon",
+            "Hem banliyö treni hem de Raide-Jokeri (15) hattına yürüme mesafesi",
+            "K-Supermarket Mustapekka, S-Market, okul ve kreşlere çok yakın"
+          ],
+          "resale_liquidity": "Yüksek. AB bilet bölgesinde olması, tren + Raide-Jokeri kesişimi ve aile dostu profili sayesinde LVIS'i yapılmış 3 odalı daireler Oulunkylä'da her dönem kolay alıcı ve kiracı bulur.",
+          "safety_vibe": "Mäkitorpantie ve çevresindeki park/konut alanı gündüz ve gece gayet güvenli ve sessizdir. Huzursuzluk ve alkol/madde kaynaklı gürültü sadece Ogeli ostari ve tren istasyonu çevresinde yoğunlaşır.",
+          "unfiltered_verdict": "Oulunkylä (Ogeli), Helsinki'nin kuzeyinde aileler ve merkeze çalışanlar tarafından ciddi talep gören, yeşil ve oturmuş bir orta sınıf bölgesidir. Mäkitorpantie 30, çıkmaz sokak üzerinde ve parklara bitişik olduğu için mikrolokasyon olarak oldukça sakin ve huzurludur. Ancak gerçekçi olmak gerekirse, 600-900 metre mesafedeki eski Ogeli AVM (ostari) ve tren istasyonu çevresi akşam saatlerinde Helsinki banliyö istasyonlarına özgü alkol/madde kullanıcıları ve hafif huzursuzluk barındırır. Bu sokak o karmaşadan izole kaldığı için günlük yaşamda ciddi bir güvenlik sorunu yaratmaz."
+        },
+        "plot": {
+          "details": "3.035 m² büyüklüğünde kendi arsası (oma tontti), bu da arsa kirası artış riskini tamamen ortadan kaldırıyor. Ancak arsa As Oy Mäkitorpantie 30 (506/1000) ve Asunto Oy Oulunkylän Onnela (494/1000) arasında ortak mülkiyetli; ortak kullanım sözleşmesi (hallinnanjakosopimus) detayları mutlaka incelenmeli.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Mäkitorpantie 30",
+          "area_sqm": 65,
+          "build_year": 1969,
+          "building_type": "Kerrostalo",
+          "city": "Helsinki",
+          "condition_label": "Orta",
+          "district": "Oulunkylä",
+          "energy_class": "E2018",
+          "floor": "2/3 (Asansör yok)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": false,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00640",
+          "rooms_layout": "3h+kk+kh+las.p",
+          "title": "3h+kk+kh+las.p, Oulunkylä"
+        },
+        "pros": [
+          "2016-2017'de LVIS (putkiremontti) yapılmış olması büyük masraf riskini ortadan kaldırıyor",
+          "Oma tontti (kendi arsası) ve bakım şirketi (huoltoyhtiö) sayesinde zahmetsiz ve öngörülebilir mülkiyet",
+          "AB bilet bölgesinde tren, direkt otobüs (64) ve Raide-Jokeri (15) üçlüsüyle süper ulaşım",
+          "Çıkmaz sokakta, park manzaralı ve batı cepheli cam balkonlu sakin konum"
+        ],
+        "questions_to_ask": [
+          "2021-2022'deki yeraltı suyu sorunu (pohjavesiongelma) ve 2022-2023 drenaj tadilatı sonrası bodrum/temel nem değerleri tamamen normale döndü mü?",
+          "2025-2026 düz çatı incelemesi, 2026-2027 kalorifer tesisatı ve 2029-2030 balkon tadilatları için daire başına tahmini maliyet beklentisi nedir?",
+          "Ortak mülkiyetli arsa (As Oy Oulunkylän Onnela ile 506/1000) için hallinnanjakosopimus kapsamında ortak gider paylaşımı ve otopark kuralları nasıl işliyor?"
+        ],
+        "red_flags": [
+          "Asansör yok (2/3 kat) — ileride satarken yaşlı alıcıları ve bebek arabalı aileleri eleyebilir",
+          "2021-2022'de binada yeraltı suyu sorunu (pohjavesiongelma) yaşanmış ve pompa yenilenmiş; sorunun tamamen çözülüp çözülmediği teyit edilmeli",
+          "2026-2030 arasında kalorifer tesisatı, cephe durum tespiti, balkon tadilatı ve 2010 yapımı düz çatı (tasakatto) incelemesi ek site borcu çıkaracak",
+          "Asbest testi (asbestikartoitus) yapılmamış; 1969 binada mutfak veya yüzey tadilatı yaparken ekstra maliyet çıkacaktır"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2018-2019'da sıva onarımı yapılmış ancak 2027-2028'de cephe durum tespiti, 2029-2030'da balkon tadilatı planlanıyor.",
+            "status": "planned",
+            "year": "2027-2030"
+          },
+          "overall_risk": "medium",
+          "putkiremontti": {
+            "note": "Kapsamlı LVIS tadilatı yapılmış ve banyo bu süreçte yenilenmiş. Uzun yıllar tesisat riski yok.",
+            "status": "done",
+            "year": "2016-2017"
+          },
+          "roof": {
+            "note": "Düz çatı (tasakatto / huopakate) 2010'da yenilenmiş. 2025-2026'da durum tespiti planlanıyor; düz çatılarda ömür 20-25 yıl olduğundan takip edilmeli.",
+            "status": "done",
+            "year": "2010"
+          },
+          "summary": "En büyük maliyet kalemi olan LVIS (putkiremontti) 2016-2017'de yapılmış ve 2022-2023'te drenaj (salaoja) sorununa müdahale edilmiş olması büyük artı. Ancak önümüzdeki 5 yılda kalorifer tesisatı dengeleme, cephe incelemesi ve balkon tadilatı gibi orta-büyük ölçekli masraflar var; ayrıca 2010 yapımı düz çatı (tasakatto) 15 yılı doldurduğu için yakında ek bakım gerektirebilir.",
+          "upcoming_major": [
+            "2025-2026: Düz çatı (vesikatto) durum tespiti ve atık istasyonu yenileme",
+            "2026-2027: Kalorifer tesisatı hat vanaları, termostat değişimi ve sistem dengeleme",
+            "2027-2028: Cephe (julkisivu) durum tespiti",
+            "2029-2030: Balkonların ve garaj kapılarının tadilatı"
+          ],
+          "windows_doors": {
+            "note": "Pencereler ve balkon kapıları 2006'da yenilenmiş. 2030-2031'de daire kapılarının boyanması planlanıyor.",
+            "status": "done",
+            "year": "2006"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 21,
+          "primary_lines": "I / P / K banliyö trenleri (Oulunkylä istasyonu ~900 m), Direkt Otobüs 64 (kapı önü ~60 m), Raide-Jokeri 15 (~600 m)",
+          "summary": "Oulunkylä istasyonuna yaklaşık 10 dakikalık yürüyüşle I/P/K trenlerine binip 7-8 dakikada Rautatientori'ye inilebilir (toplam ~20-21 dk). Yürümek istemeyenler için evin 60 metre önünden geçen 64 numaralı otobüs de merkeze direkt gidiyor. AB bilet bölgesinde olması aylık ulaşım maliyetini düşük tutuyor; Raide-Jokeri 15 ise Espoo ve Itäkeskus yönüne mükemmel çapraz bağlantı sağlıyor.",
+          "transfers": 0,
+          "walking_minutes": 10
+        },
+        "verdict_summary": "LVIS tadilatı yapılmış, kendi arsasında ve ulaşımı mükemmel bir Oulunkylä dairesi olarak kesinlikle güçlü bir aday; ancak asansörsüz oluşu ve 2026-2030 arası gelecek balkon/tesisat tadilatları nedeniyle 215.000-220.000 € bandında (pazarlıkla) alınması çok daha mantıklı. En büyük artısı AB zonunda risksiz arsa + bitmiş tesisat kombinasyonu, en büyük riski ise geçmiş yeraltı suyu (pohjavesi) geçmişi ve yaklaşan balkon/düz çatı masrafları."
+      },
+      "analyzedAt": "2026-12-07T21:55:28.254Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1315,
+        "bankLoanAmount": 162970,
+        "debtFreePrice": 212970,
+        "discountAmountEur": 16030,
+        "discountPct": 7,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 360,
+        "hoitovastikePerSqm": 5.54,
+        "housingLoan": 14370,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 229000,
+        "listPricePerSqm": 3523,
+        "listSalesPrice": 214630,
+        "listTotalMonthlyCost": 1202,
+        "monthlySavingsFromNegotiation": 72,
+        "mortgageMonthly": 732,
+        "mortgageStressMonthly": 875,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 7
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 3276,
+        "rahoitusvastike": 250,
+        "salesPrice": 198600,
+        "totalCashNeeded": 53195,
+        "totalInterestPaid": 100481,
+        "totalMonthlyCost": 1130,
+        "totalMonthlyCostStress": 1273,
+        "totalVastikeAndRunning": 398,
+        "transferTaxEur": 3195,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 38
+      },
+      "createdAt": "2026-12-07T21:55:28.259Z",
+      "id": "home_1796680528259_rgggqd",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/193/2738193/0e76b9541118d347871c0e0e51d244c4/deebc5751ad4db11a3a4811ea0771c12/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/54058711",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+kk+kh+las.p, Oulunkylä",
+      "totalScore": 80,
+      "updatedAt": "2026-12-07T21:55:28.259Z",
+      "url": "https://www.etuovi.com/kohde/54058711?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 1,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 18320,
+        "listDebtFreePrice": 229000,
+        "listSalesPrice": 214630,
+        "debtFreePrice": 210680,
+        "salesPrice": 196310,
+        "housingLoan": 14370,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 170680,
+        "mortgageMonthly": 766,
+        "mortgageStressMonthly": 916,
+        "hoitovastike": 360,
+        "rahoitusvastike": 250,
+        "waterMonthly": 38,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 398,
+        "totalMonthlyCost": 1165,
+        "listTotalMonthlyCost": 1247,
+        "monthlySavingsFromNegotiation": 82,
+        "totalMonthlyCostStress": 1314,
+        "altKeepCompanyLoanMonthly": 1350,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3160,
+        "totalCashNeeded": 43160,
+        "pricePerSqm": 3241,
+        "listPricePerSqm": 3523,
+        "hoitovastikePerSqm": 5.54,
+        "totalInterestPaid": 105235
+      },
+      "liveScore": 82,
+      "maint": {
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "2024'te yenilenmiş mutfak, banyo, zeminler, batı cepheli balkon ve verimli 63,6 m² plan çok iyi; ancak asansörsüz 3/3 kat olması ve daire içi sauna bulunmaması ciddi eksi.",
+            "score": 68
+          },
+          "financial_value": {
+            "reason": "LVIS ve mutfağı yeni yapılmış bir daire için 3.129 €/m² iyi bir fiyat, ancak 7,30 €/m² hoitovastike oma tontti bir bina için çok yüksek ve aylık nakit akışını zorluyor.",
+            "score": 72
+          },
+          "neighborhood": {
+            "reason": "Oulunkylä aileler için sağlam, yeşil ve likit bir bölge; istasyon/ostari yakınlığının getirdiği ufak pürüzler dışında ciddi bir sorunu yok.",
+            "score": 78
+          },
+          "plot_ownership": {
+            "reason": "Helsinki'de kendi arsası (oma tontti) olması uzun vadeli en büyük finansal güvencelerden biri.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "2024'te geleneksel putkiremontti'nin bitmiş olması büyük güvence; fakat 18 dairelik küçük sitede 2030 çatı yenilemesi ve belirsiz pencere/balkon durumu puan kırıyor.",
+            "score": 78
+          },
+          "transit_helsinki": {
+            "reason": "AB bölgesinde, kapıdan kapıya 16 dakikada direkt trenle merkeze ulaşım ve üstüne Raide-Jokeri 15 bağlantısı olağanüstü.",
+            "score": 92
+          }
+        },
+        "financials": {
+          "area_sqm": 63.6,
+          "debt_free_price_eur": 199000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "2024'te putkiremontti, mutfak ve banyosu yenilenmiş bir Helsinki dairesi için 3.129 €/m² borçsuz fiyat makul; ancak 7,30 €/m² olan hoitovastike kendi arsası olan bir bina için fazlasıyla yüksek (18 dairelik küçük site olmasının dezavantajı). 84 bin €'luk site borcunun rahoitusvastike'siyle aylık toplam aidat 1.052 €'yu aşıyor. Asansörsüz 3. kat ve yüksek aidat nedeniyle -%7 pazarlık (~185.000 €) agresif ama denenebilir bir hedef; satıcı muhtemelen 190.000-193.000 € bandında direnecektir.",
+          "hoitovastike_eur": 464.28,
+          "housing_loan_eur": 84063.13,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Otopark 40 €/ay (Sitede 18 daireye karşılık 4 garaj ve 5 açık park yeri var, sıra olabilir; 2024'te EV şarjı eklendi)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 588.3,
+          "sales_price_eur": 114936.87,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 23,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Belirtilmemiş",
+          "details": "Bina ve bahçe/kar küreme (lumityöt) bakımı profesyonel bakım şirketi (huoltoyhtiö) tarafından yapılıyor. Ev sahibinin kar küreme veya dış mekan bakımıyla uğraşması gerekmiyor.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Ağırlıklı olarak çocuklu aileler, orta-üst gelirli çalışanlar ve yaşlı yerel Finliler yaşar. Sosyal konut (Heka) yoğunluğu çevre bazı semtlere göre düşüktür; okulları (özellikle Oulunkylän yhteiskoulu) iyi bilinir.",
+          "negatives": [
+            "Ogeli ostari ve istasyon çevresinde akşamları lokal alkol tüketen gruplar bulunabiliyor",
+            "Ana ulaşım akslarına yakınlık nedeniyle dönem dönem trafik/şehir gürültüsü olabilir"
+          ],
+          "positives": [
+            "Tren istasyonu (500 m) ve Raide-Jokeri 15 (400 m) kesişiminde mükemmel ulaşım",
+            "S-Market, sağlık hizmetleri, parklar ve spor alanları 3-10 dk yürüme mesafesinde",
+            "Helsinki içinde aile dostu, yeşil ve değerini koruyan yerleşim bölgesi"
+          ],
+          "resale_liquidity": "Yüksek. AB bölgesinde, tren ve Raide-Jokeri'ye yürüme mesafesinde, putkiremontti'si bitmiş 3 odalı daire her zaman alıcı bulur; tek frenleyici faktör asansörsüz 3. kat olması ve yüksek hoitovastike'dir.",
+          "safety_vibe": "Genel olarak güvenli. İstasyon ve Ogeli çevresinde akşamları hafif huzursuzluk ve pub müşterileri görülebilir ama ciddi bir güvenlik tehdidi veya çeteleşme sorunu yoktur.",
+          "unfiltered_verdict": "Oulunkylä, Helsinki'nin köklü, yeşil ve genel olarak nezih orta sınıf yerleşim bölgelerinden biridir; Malmi veya Kontula gibi sorunlu doğu/kuzey banliyöleriyle karıştırılmamalıdır. Ancak Mäkitorpantie 33, Ogeli alışveriş merkezi (250 m) ve tren istasyonuna (500 m) çok yakın olduğu için akşamları istasyon ve market çevresinde takılan klasik mahalle alkoliklerine ve ufak tefek gürültüye denk gelmek mümkündür. Sokağın kendisi ise parkın (Leikkipuisto Mäkitorppa) hemen yanında, daha sakin bir konut sokağıdır."
+        },
+        "plot": {
+          "details": "Site 1.473 m² büyüklüğünde kendi arsasına (oma tontti) sahip. Arsa kirası artışı veya sözleşme yenileme riski sıfır.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Mäkitorpantie 33 A",
+          "area_sqm": 63.6,
+          "build_year": 1963,
+          "building_type": "Kerrostalo",
+          "city": "Helsinki",
+          "condition_label": "İyi",
+          "district": "Oulunkylä",
+          "energy_class": "D2018",
+          "floor": "3/3 (En üst kat, asansör yok)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": false,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00640",
+          "rooms_layout": "3h+k+kh",
+          "title": "3h+k+kh, Oulunkylä"
+        },
+        "pros": [
+          "2024'te geleneksel putkiremontti (LVIS), HTH mutfak, banyo ve zeminler tamamen yenilenmiş",
+          "Oma tontti (kendi arsası) ve profesyonel bakım şirketi (huoltoyhtiö)",
+          "AB bölgesinde direkt trenle ~16 dakikada Rautatientori'ye ulaşım + Raide-Jokeri 15",
+          "En üst kat (üst komşu gürültüsü yok), köşe daire ve batı cepheli balkon"
+        ],
+        "questions_to_ask": [
+          "Hoitovastike neden 7,30 €/m² gibi yüksek bir seviyede; içinde olağanüstü bir gider veya kredi/bakım kalemi mi var?",
+          "2025'te yapılan beton balkon/teras etüdünün sonucu nedir ve 2030 çatı yenilemesi için tahmini maliyet ne kadar?",
+          "Pencereler en son ne zaman yenilendi ve sitedeki otopark/garaj yerleri için şu an bekleme sırası var mı?"
+        ],
+        "red_flags": [
+          "Hoitovastike 7,30 €/m² (464,28 €/ay) ile oma tontti bir bina için aşırı yüksek; neden bu kadar yüksek olduğu incelenmeli",
+          "Asansörsüz 3/3 en üst kat (bebek arabası, ağır alışveriş ve ileride yeniden satış açısından dezavantaj)",
+          "18 dairelik küçük sitede 2030 çatı yenilemesi ve 2025 balkon etüdü sonrası daire başına yüksek yeni borç payı çıkabilir",
+          "Pencerelerin ne zaman yenilendiği ilanda belirtilmemiş"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "Balkonlar 2015'te onarılmış ancak 2025'te beton balkon ve teraslar için yeni etüt ve planlama yapılmış; yakında ek masraf çıkabilir.",
+            "status": "planned",
+            "year": "2025"
+          },
+          "overall_risk": "medium",
+          "putkiremontti": {
+            "note": "Geleneksel LVIS-peruskorjaus, sauna ve merdiven boşluğu yenilemesi 2024'te tamamlandı.",
+            "status": "done",
+            "year": "2024"
+          },
+          "roof": {
+            "note": "Sac çatı 2023'te boyanıp contalanmış ancak 2029'da planlama, 2030'da komple çatı yenileme (vesikatteen uusimistyöurakka) öngörülüyor.",
+            "status": "planned",
+            "year": "2030"
+          },
+          "summary": "En büyük maliyet bombası olan geleneksel putkiremontti (LVIS) 2024'te tamamlanmış, bu çok büyük bir artı. Ancak 18 dairelik küçük bir sitede 2030 için planlanan çatı yenilemesi ve 2025'te etüdü yapılan balkon/teras işleri daire başına tekrar ciddi bir fatura çıkaracaktır.",
+          "upcoming_major": [
+            "2028: Çöp alanının (jätepiste) yenilenmesi ve çatı durum değerlendirmesi",
+            "2029-2030: Çatı kaplamasının komple yenilenmesi (vesikatteen uusiminen)",
+            "2025'te planlaması yapılan beton balkon/teras onarımlarının olası uygulaması"
+          ],
+          "windows_doors": {
+            "note": "İlanda pencere yenilemesine dair bilgi yok; 1963 yapımı binada pencerelerin durumu ve değişim yılı mutlaka sorulmalı.",
+            "status": "unknown",
+            "year": null
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 16,
+          "primary_lines": "I, P, K, T banliyö trenleri + Raide-Jokeri 15 (hafif raylı)",
+          "summary": "Oulunkylä istasyonuna 6 dakika yürüyüşün ardından I/P/K trenleriyle aktarmasız 8-9 dakikada Rautatientori'ye ulaşılır (kapıdan kapıya ~16 dk). Seferler çok sıktır, gece tren/otobüs bağlantısı güçlüdür ve AB bilet bölgesinde olması aylık ulaşım maliyetini düşük tutar.",
+          "transfers": 0,
+          "walking_minutes": 6
+        },
+        "verdict_summary": "Putkiremontti'si ve içi 2024'te yenilenmiş, AB bölgesinde 16 dakikada merkeze inen oma tontti bir 3h için 199.000 € mantıklı bir başlangıç; ancak asansörsüz 3. kat, 7,30 €/m²'lik yüksek hoitovastike ve 2030 çatı masrafı nedeniyle -%7 (~185.000 €) teklifle masaya oturup 190.000 € civarında anlaşmak en rasyonel hamle olur. Merdiven çıkmak sorun değilse ve yüksek aidat bütçeyi sarsmıyorsa güçlü bir aday."
+      },
+      "analyzedAt": "2026-12-07T21:52:46.343Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1328,
+        "bankLoanAmount": 135070,
+        "debtFreePrice": 185070,
+        "discountAmountEur": 13930,
+        "discountPct": 7,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 464,
+        "hoitovastikePerSqm": 7.3,
+        "housingLoan": 84063,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 199000,
+        "listPricePerSqm": 3129,
+        "listSalesPrice": 114937,
+        "listTotalMonthlyCost": 1179,
+        "monthlySavingsFromNegotiation": 63,
+        "mortgageMonthly": 607,
+        "mortgageStressMonthly": 725,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 7
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2910,
+        "rahoitusvastike": 588,
+        "salesPrice": 101007,
+        "totalCashNeeded": 52776,
+        "totalInterestPaid": 83279,
+        "totalMonthlyCost": 1117,
+        "totalMonthlyCostStress": 1235,
+        "totalVastikeAndRunning": 510,
+        "transferTaxEur": 2776,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 46
+      },
+      "createdAt": "2026-12-07T21:52:46.347Z",
+      "id": "home_1796680366347_oq2cx5",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/349/2791349/0e76b9541118d347871c0e0e51d244c4/f1f046ec9fe12cdf08a2b2a675187047/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/80555023",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+kh, Oulunkylä",
+      "totalScore": 81,
+      "updatedAt": "2026-12-07T21:52:46.347Z",
+      "url": "https://www.etuovi.com/kohde/80555023?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 2,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 15920,
+        "listDebtFreePrice": 199000,
+        "listSalesPrice": 114937,
+        "debtFreePrice": 183080,
+        "salesPrice": 99017,
+        "housingLoan": 84063,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 143080,
+        "mortgageMonthly": 642,
+        "mortgageStressMonthly": 768,
+        "hoitovastike": 464,
+        "rahoitusvastike": 588,
+        "waterMonthly": 46,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 510,
+        "totalMonthlyCost": 1153,
+        "listTotalMonthlyCost": 1224,
+        "monthlySavingsFromNegotiation": 71,
+        "totalMonthlyCostStress": 1278,
+        "altKeepCompanyLoanMonthly": 1364,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 2746,
+        "totalCashNeeded": 42746,
+        "pricePerSqm": 2879,
+        "listPricePerSqm": 3129,
+        "hoitovastikePerSqm": 7.3,
+        "totalInterestPaid": 88218
+      },
+      "liveScore": 82,
+      "maint": {
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "En üst kat, cam balkon ve 2020 parkeler güzel; ancak asansör yok, daire içi sauna yok ve genel kondisyon 'orta' (tyydyttävä) seviyesinde.",
+            "score": 60
+          },
+          "financial_value": {
+            "reason": "Tadilatları bitmiş ve kendi arsalı bir Helsinki 3+1'i için 2.905 €/m² fiyat ve 4,20 €/m² hoitovastike çok güçlü bir fiyat/performans sunuyor.",
+            "score": 82
+          },
+          "neighborhood": {
+            "reason": "Sakin, güvenli ve spor parkına komşu pratik bir lokasyon ancak prestiji düşük ve sanayi aksına yakın sıradan bir banliyö.",
+            "score": 68
+          },
+          "plot_ownership": {
+            "reason": "12.151 m² kendi arsası (oma tontti) sayesinde sıfır kira artışı riski ve yüksek uzun vadeli güvence.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "Putkiremontti (2019), çatı (2013), cephe (1997) ve pencere/kapı/balkon (2024) dahil tüm ağır masraflar tamamlanmış; yakın vadede büyük PTS riski yok.",
+            "score": 90
+          },
+          "transit_helsinki": {
+            "reason": "AB zonu ve kapı önü otobüs durağı artı olsa da doğrudan metro/tren olmaması ve merkeze ~35 dk sürmesi puan kırıyor.",
+            "score": 62
+          }
+        },
+        "financials": {
+          "area_sqm": 68.5,
+          "debt_free_price_eur": 199000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "2.905 €/m² borçsuz fiyat ve 4,20 €/m² gibi düşük bir hoitovastike, tüm büyük tadilatları bitmiş ve kendi arsası olan bir Helsinki dairesi için oldukça rekabetçi. Fiyat zaten 209.000 €'dan 199.000 €'ya düşürülmüş; buna rağmen asansörsüz 3. kat ve 'tyydyttävä' (orta) kondisyon gerekçesiyle -%7 pazarlık (~185.000 €) agresif ama durgun piyasada denenebilir, muhtemelen 188.000–192.000 € bandında anlaşma zemini doğar.",
+          "hoitovastike_eur": 287.7,
+          "housing_loan_eur": 39645.36,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Isıtmalı/yavaş şarjlı otopark 15 €/ay, 11 kW EV şarjlı 20 €/ay (sıra listesi var)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 359.63,
+          "sales_price_eur": 159354.64,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 24,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Kiinteistöpalvelu Norppa / Remontti Norppa Oy",
+          "details": "Kar küreme (lumityöt), bahçe ve bina bakımı profesyonel bakım şirketi (huoltoyhtiö) tarafından yürütülüyor. Ev sahiplerine fiziksel bakım veya talkoot yükü çıkmıyor.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Ağırlıklı olarak orta gelirli aileler, yaşlı uzun dönem sakinler ve Helsinki içinde uygun fiyatlı ev arayan çalışan kesim yaşar. Yerel algı nötr ve pragmatiktir; okul ve kreşler yürüme mesafesinde, çevre aile yaşamına uygundur.",
+          "negatives": [
+            "Prestiji düşük, Vihdintie sanayi/oto galeri bölgesine yakın sıradan banliyö havası",
+            "Yürüme mesafesinde metro veya banliyö tren istasyonu olmaması"
+          ],
+          "positives": [
+            "Konalan liikuntapuisto (spor parkı) ve yeşil alanlara 5-6 dakika yürüme mesafesi",
+            "İstasyon çevresi gürültüsü ve sosyal sorunlarından uzak, sakin mikrolokasyon",
+            "Ristikko AVM, Lidl ve K-Supermarket gibi günlük marketlere kolay erişim"
+          ],
+          "resale_liquidity": "200.000 € altında, putkiremontti'si bitmiş ve kendi arsalı 3 odalı bir Helsinki dairesi her zaman bütçe odaklı alıcı bulur. Ancak asansörsüz 3. kat olması yaşlı alıcıları ve bebek arabalı ailelerin bir kısmını elediği için likiditeyi bir miktar sınırlar.",
+          "safety_vibe": "Akşam ve gece saatlerinde genel olarak sakin ve güvenlidir. Büyük bir tren istasyonu veya sorunlu bir ostari meydanı olmadığı için alkol/madde kaynaklı sokak taşkınlığı düşüktür.",
+          "unfiltered_verdict": "Konala, Batı Helsinki'de Vihdintie sanayi/ticaret aksına komşu, iddiasız, sakin ve sıradan bir banliyö bölgesidir. Prestijli veya havalı bir semt değildir ancak Malminkartano veya Kannelmäki istasyon çevrelerindeki kronik kaos ve huzursuzluk burada yoktur. Vuorikummuntie, Konala spor parkının hemen yanında yer alan nispeten huzurlu ve yeşil bir ceptir; günlük yaşam pratiktir ama şehir içi canlılık beklememek gerekir."
+        },
+        "plot": {
+          "details": "Site 12.151 m² büyüklüğünde tamamen kendi arsası (oma tontti) üzerinde yer alıyor. Arsa kirası artışı veya sözleşme yenileme riski sıfır; bu da uzun vadede aidat istikrarı açısından büyük avantaj.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Vuorikummuntie 6a",
+          "area_sqm": 68.5,
+          "build_year": 1968,
+          "building_type": "Kerrostalo",
+          "city": "Helsinki",
+          "condition_label": "Orta",
+          "district": "Konala",
+          "energy_class": "D2018",
+          "floor": "3/3 (En üst kat, asansör yok)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": false,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00390",
+          "rooms_layout": "3h+k+kph+lasitettu parveke",
+          "title": "3h+k+kph+lasitettu parveke, Konala"
+        },
+        "pros": [
+          "Putkiremontti (2019), pencereler/kapılar/balkonlar (2024) ve çatı dahil tüm ağır tadilatların bitmiş olması",
+          "Oma tontti (kendi arsası) ve 4,20 €/m² gibi düşük aylık hoitovastike",
+          "Helsinki AB zonunda 2.905 €/m² gibi ulaşılabilir borçsuz fiyat ve profesyonel bakım şirketi (huoltoyhtiö)",
+          "En üst kat (3/3), camlı balkon ve spor parkına komşu sakin konum"
+        ],
+        "questions_to_ask": [
+          "39.645 €'luk site borcunun (yhtiölaina) mevcut faiz oranı nedir ve bu borç hangi tadilatlardan (2019 putkiremontti mi, 2024 pencere/balkon mu) kalma?",
+          "Dairenin kondisyonu neden 'tyydyttävä' olarak işaretlenmiş; mutfak dolapları/cihazları ve 2019'da yenilenen banyoda bilinen bir kusur var mı?",
+          "Otopark sıra listesinde şu an kaç kişi bekliyor; ısıtmalı veya EV şarjlı park yeri almak ortalama ne kadar sürer?"
+        ],
+        "red_flags": [
+          "3. katta olmasına rağmen binada asansör olmaması (günlük konfor ve ileride satışta alıcı havuzunu daraltır)",
+          "Daire kondisyonunun 'Tyydyttävä' (orta) olması (özellikle mutfak ve yüzeylerde yenileme masrafı çıkabilir)",
+          "39.645 € tutarındaki site borcu (yhtiölaina) nedeniyle aylık 359,63 € rahoitusvastike yükü (yılda sadece Haziran ve Aralık'ta kapatılabiliyor)"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "1997'de dış cephe tuğla kaplama ile yenilendi; 2024'te balkonlar ve arka duvarları onarıldı.",
+            "status": "done",
+            "year": "1997 / 2024"
+          },
+          "overall_risk": "low",
+          "putkiremontti": {
+            "note": "Putkiremontti, drenaj (salaojat) ve havalandırma temizliği/ayarları 2019'da tamamlandı.",
+            "status": "done",
+            "year": "2019"
+          },
+          "roof": {
+            "note": "Sac çatılar 2013'te yenilendi, 2016'da boyandı.",
+            "status": "done",
+            "year": "2013 / 2016"
+          },
+          "summary": "1968 yapımı bir bina için neredeyse kusursuz bir tadilat geçmişi var. Su/kanalizasyon (putkiremontti), drenaj, çatı, dış cephe, pencereler, kapılar ve balkonların tamamı yapılmış; önümüzdeki 5 yılda sadece rutin bakım görünüyor.",
+          "upcoming_major": [],
+          "windows_doors": {
+            "note": "2024'te dış/daire kapıları, pencereler, balkon kapıları ve kilit sistemi yenilendi.",
+            "status": "done",
+            "year": "2024"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": false,
+          "minutes_to_rautatientori": 35,
+          "primary_lines": "Otobüs 30 / 37 (Kamppi üzerinden) veya Pitäjänmäki tren istasyonuna aktarma (A/L treni)",
+          "summary": "Otobüs durağı kapının 1-2 dakika önünde ve bölge ucuz AB bilet zonunda yer alıyor. Ancak raylı sistem doğrudan yürüme mesafesinde olmadığı için Rautatientori'ye kapıdan kapıya ulaşım trafik ve aktarma/Kamppi yürüyüşüne bağlı olarak ortalama 32-38 dakika sürüyor.",
+          "transfers": 1,
+          "walking_minutes": 2
+        },
+        "verdict_summary": "Teknik ve finansal açıdan Helsinki'de nadir bulunacak kadar temiz, tüm büyük tadilatları bitmiş ve kendi arsalı bir fiyat/performans fırsatı; ancak asansörsüz 3. kat, daire içi sauna eksikliği ve raylı sisteme uzaklık kabul edilebilirse alınır. Fiyat zaten 10.000 € kırıldığı için -%7 hedefi (~185.000 €) sert ama denenebilir; 188.000–192.000 € aralığında yakalanırsa mantıklı bir hamle olur."
+      },
+      "analyzedAt": "2026-12-07T21:47:27.197Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1124,
+        "bankLoanAmount": 135070,
+        "debtFreePrice": 185070,
+        "discountAmountEur": 13930,
+        "discountPct": 7,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 288,
+        "hoitovastikePerSqm": 4.2,
+        "housingLoan": 39645,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 199000,
+        "listPricePerSqm": 2905,
+        "listSalesPrice": 159355,
+        "listTotalMonthlyCost": 1005,
+        "monthlySavingsFromNegotiation": 63,
+        "mortgageMonthly": 607,
+        "mortgageStressMonthly": 725,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 7
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2702,
+        "rahoitusvastike": 360,
+        "salesPrice": 145425,
+        "totalCashNeeded": 52776,
+        "totalInterestPaid": 83279,
+        "totalMonthlyCost": 942,
+        "totalMonthlyCostStress": 1061,
+        "totalVastikeAndRunning": 336,
+        "transferTaxEur": 2776,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 48
+      },
+      "createdAt": "2026-12-07T21:47:27.199Z",
+      "id": "home_1796680047199_yco1x6",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/529/2712529/0e76b9541118d347871c0e0e51d244c4/c954fd0586a18b45946f8cc7896943e3/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/56108498",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+kph+lasitettu parveke, Konala",
+      "totalScore": 79,
+      "updatedAt": "2026-12-07T21:47:27.199Z",
+      "url": "https://www.etuovi.com/kohde/56108498?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 3,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 15920,
+        "listDebtFreePrice": 199000,
+        "listSalesPrice": 159355,
+        "debtFreePrice": 183080,
+        "salesPrice": 143435,
+        "housingLoan": 39645,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 143080,
+        "mortgageMonthly": 642,
+        "mortgageStressMonthly": 768,
+        "hoitovastike": 288,
+        "rahoitusvastike": 360,
+        "waterMonthly": 48,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 336,
+        "totalMonthlyCost": 978,
+        "listTotalMonthlyCost": 1050,
+        "monthlySavingsFromNegotiation": 71,
+        "totalMonthlyCostStress": 1104,
+        "altKeepCompanyLoanMonthly": 1160,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 2746,
+        "totalCashNeeded": 42746,
+        "pricePerSqm": 2673,
+        "listPricePerSqm": 2905,
+        "hoitovastikePerSqm": 4.2,
+        "totalInterestPaid": 88218
+      },
+      "liveScore": 78,
+      "maint": {
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
+      },
+      "transitMeta": {
+        "railType": "transfer_required",
+        "badgeText": "🔁 Aktarmalı (1)",
+        "pillClass": "pill-red",
+        "isDirectRail": false
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "Asansörlü 3. kat, güney cepheli camlı balkon, kendi saunası, 2021 mutfağı ve 2026 banyosu çok iyi; ancak genel kondisyon 'tyydyttävä' olarak belirtilmiş.",
+            "score": 76
+          },
+          "financial_value": {
+            "reason": "Liste fiyatına gizlenmiş ~66.200 € putkiremontti borcu toplam maliyeti 4.234 €/m²'ye çıkarıyor; 6,60 €/m² hoitovastike de oma tontti için oldukça yüksek.",
+            "score": 54
+          },
+          "neighborhood": {
+            "reason": "Spor imkanları ve aile uygunluğu iyi, sokak sakin; ancak Ogeli ostari ve istasyon çevresinin salaş/huzursuz profili puanı kırıyor.",
+            "score": 72
+          },
+          "plot_ownership": {
+            "reason": "6.103 m² kendi arsası (oma tontti) kira riskini sıfırlıyor, ancak planlanan 5 katlı ek bina inşaatı ileride gürültü ve yoğunluk yaratabilir.",
+            "score": 90
+          },
+          "renovations_building": {
+            "reason": "Boru (2026), drenaj (2025), asansör (2020), pencere (2014) ve çatı gibi en pahalı kalemlerin tamamı yapılmış durumda.",
+            "score": 86
+          },
+          "transit_helsinki": {
+            "reason": "AB bölgesinde, Rautatientori'ye aktarmasız trenle kapıdan kapıya ~21 dakika ve Raide-Jokeri 15 avantajı çok güçlü.",
+            "score": 87
+          }
+        },
+        "financials": {
+          "area_sqm": 73.5,
+          "debt_free_price_eur": 245000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "İlandaki 245.000 € (3.333 €/m²) fiyat yanıltıcıdır; 2026 sonunda dağıtılacak ~66.200 € (900 €/m²) putkiremontti borcuyla gerçek borçsuz fiyat ~311.200 € (4.234 €/m²) seviyesine çıkar. Ayrıca kendi arsasında olan bir bina için 485,10 €/ay (6,60 €/m²) hoitovastike oldukça yüksektir (içinde hoitovastikelaina yükü de var). Bu gizli borç ve yüksek aidat nedeniyle -%8 pazarlık hedefi (~225.400 €, borç dahil ~291.600 €) kesinlikle gerçekçi ve hatta alım için zorunludur.",
+          "hoitovastike_eur": 485.1,
+          "housing_loan_eur": 0,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Isıtmalı direk 14 €/ay, soğuk 7 €/ay (sıra/jonotus var)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 0,
+          "sales_price_eur": 245000,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 20,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Belirtilmemiş (10+ Isännöinti Oy yönetiminde)",
+          "details": "Profesyonel bakım şirketi (huoltoyhtiö) mevcut. Kar küreme, bahçe ve genel bina bakımı site tarafından yürütülüyor, ev sahibine fiziksel iş yükü çıkmıyor.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Bölgede orta sınıf aileler, yaşlı yerel sakinler ve belirli oranlarda sosyal konut (Heka) sakinleri bir arada yaşar. Hem Fince hem İsveççe okulların ve spor tesislerinin varlığı çocuklu aileleri çeker; yerel algı 'pratik, ulaşılabilir ama biraz sıradan' yönündedir.",
+          "negatives": [
+            "Oulunkylä istasyonu ve Ogeli ostari çevresinde akşamları huzursuzluk ve alkol tüketimi",
+            "Semtteki sosyal konut yoğunluğu nedeniyle sokak bazlı kalite farkları"
+          ],
+          "positives": [
+            "Oulunkylä spor parkı, buz pisti ve yürüyüş rotalarına yürüme mesafesi",
+            "Hem tren hem de Raide-Jokeri (15) hattına yakınlık",
+            "İstasyon/ostari gürültüsünden bir miktar uzak, sakin avlu cephesi"
+          ],
+          "resale_liquidity": "AB bilet bölgesinde olması, tren istasyonu ve Raide-Jokeri (15) tramvay hattı sayesinde ikinci el satış ve kiralama likiditesi yüksektir; ancak 1970'ler binasında yüksek aidat alıcıları fiyatta pazarlığa zorlar.",
+          "safety_vibe": "Torivoudintie sokağı genel olarak sakin ve güvenlidir. Ancak akşamları Oulunkylä tren istasyonu ve Ogeli ostari çevresinde alkol kullanan gruplar ve zaman zaman huzursuzluk yaratan tipler görülür; ciddi suç oranı düşük olsa da ostari çevresi gece pek keyifli değildir.",
+          "unfiltered_verdict": "Oulunkylä (Ogeli), Helsinki'nin kuzeyinde ulaşımı çok güçlü, spor ve doğa imkanları (Oulunkylän liikuntapuisto) harika ama istasyon ve eski Ogeli AVM (ostari) çevresi biraz salaş bir semttir. Torivoudintie, istasyonun ve ostarinin tam dibindeki karmaşadan biraz daha içeride, 1970'lerin apartmanlarının bulunduğu daha sakin bir mikrolokasyonda kalır. Lüks veya prestijli bir semt değildir ama aileler ve merkeze hızlı inmek isteyen çalışanlar için fiyat/performans dengesi iyidir."
+        },
+        "plot": {
+          "details": "6.103 m² büyüklüğünde kendi arsası (oma tontti), arsa kirası artış riski yok. Ancak site yönetimi D ve E blokları arasına 5 katlı yeni bir ek bina (lisärakennus) yapmak için imar değişikliği (kaavamuutos) başvurusu yapmış; bu ileride siteye gelir getirebilir ama avlu yoğunluğunu ve inşaat gürültüsünü artıracaktır.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Torivoudintie 8 D",
+          "area_sqm": 73.5,
+          "build_year": 1977,
+          "building_type": "Kerrostalo",
+          "city": "Helsinki",
+          "condition_label": "Orta",
+          "district": "Oulunkylä",
+          "energy_class": "E2018",
+          "floor": "3/4 (Asansör var)",
+          "has_balcony": true,
+          "has_elevator": true,
+          "has_sauna": true,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00640",
+          "rooms_layout": "3h+k+kph+s+p",
+          "title": "3h+k+kph+s+p, Oulunkylä"
+        },
+        "pros": [
+          "Putkiremontti (2026), drenaj (2025), asansör (2020) ve pencereler (2014) dahil tüm ağır tadilatlar yapılmış",
+          "Oma tontti (kendi arsası) ve profesyonel bakım şirketi (huoltoyhtiö)",
+          "AB bölgesinde, merkeze aktarmasız trenle ~21 dk ve Raide-Jokeri 15 bağlantısı",
+          "Güney cepheli camlı balkon, kendi saunası ve 2021'de yenilenmiş mutfak"
+        ],
+        "questions_to_ask": [
+          "66.200 €'luk tahmini putkiremontti borcunun kesinleşmiş tutarı nedir ve aylık rahoitusvastike (faiz + anapara) ne kadar olacak?",
+          "Oma tontti olmasına rağmen hoitovastike neden 6,60 €/m² seviyesinde yüksek; bunun ne kadarı mevcut 'hoitovastikelaina' ödemesine gidiyor?",
+          "D ve E blokları arasına planlanan 5 katlı ek bina projesinin bu dairenin (D blok) manzarasına, güneş ışığına ve avlusuna etkisi nedir?"
+        ],
+        "red_flags": [
+          "İlandaki 245.000 € borçsuz fiyata DAHİL EDİLMEMİŞ ~66.200 € (900 €/m²) tutarında, 2026 sonunda dağıtılacak putkiremontti borcu",
+          "Kendi arsasında olmasına rağmen 485,10 €/ay (6,60 €/m²) gibi çok yüksek hoitovastike ve yönetimin 2 ek aidat toplama yetkisi",
+          "D ve E blokları arasına 5 katlı ek bina (lisärakennus) inşaatı için imar değişikliği başvurusu"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2015'te balkon cephe panelleri yenilendi, 2002'de balkon onarımı yapıldı.",
+            "status": "done",
+            "year": "2015"
+          },
+          "overall_risk": "low",
+          "putkiremontti": {
+            "note": "Linjasaneeraus yeni bitti, banyo ve sauna yenilendi. Ancak daire başına ~66.200 € (~900 €/m²) borç 2026 sonunda dağıtılacak.",
+            "status": "done",
+            "year": "2025-2026"
+          },
+          "roof": {
+            "note": "1999'da düz çatı beşik sac çatıya (harjakatto) çevrildi, 2018'de boyandı.",
+            "status": "done",
+            "year": "1999/2018"
+          },
+          "summary": "Teknik açıdan 1977 yapımı bir bina için neredeyse tüm büyük tadilatlar (boru, drenaj, asansör, pencere, çatı) tamamlanmış durumda. Ancak yeni biten linjasaneeraus'un ~66.200 €'luk faturası henüz hisselere yansıtılmadığı için finansal yükü kapıda.",
+          "upcoming_major": [
+            "D ve E blokları arasına 5 katlı ek bina inşaatı için imar değişikliği (kaavamuutos) süreci"
+          ],
+          "windows_doors": {
+            "note": "2014'te pencereler, 2012'de dış kapılar ve garaj kapıları yenilendi.",
+            "status": "done",
+            "year": "2014"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 21,
+          "primary_lines": "Banliyö trenleri (I, P, K), Raide-Jokeri (15), Otobüsler (64, 69)",
+          "summary": "Oulunkylä tren istasyonuna yaklaşık 10 dakikalık yürüyüşün ardından I, P veya K trenleriyle Rautatientori'ye 9-10 dakikada aktarmasız ulaşılır (kapıdan kapıya ~21 dk). AB bilet bölgesinde yer alması aylık ulaşım maliyetini düşük tutar; Raide-Jokeri 15 ile Espoo ve Itäkeskus yönüne de çok hızlı çapraz bağlantı vardır.",
+          "transfers": 0,
+          "walking_minutes": 10
+        },
+        "verdict_summary": "Teknik olarak tüm büyük tadilatları bitmiş, kendi arsasında ve ulaşımı harika bir daire; ancak 245.000 €'luk fiyatın üzerine binecek ~66.200 €'luk boru borcu ve 485 €/ay'lık yüksek aidat nedeniyle liste fiyatından kesinlikle alınmaz. Gerçek toplam maliyetin mantıklı kalması için -%8 (225.000 € civarı) veya daha sert bir pazarlıkla masaya oturulmalıdır."
+      },
+      "analyzedAt": "2026-12-07T21:58:09.499Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": null,
+        "bankLoanAmount": 185400,
+        "debtFreePrice": 225400,
+        "discountAmountEur": 19600,
+        "discountPct": 8,
+        "effectiveDownPayment": 40000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 485,
+        "hoitovastikePerSqm": 6.6,
+        "housingLoan": 0,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 245000,
+        "listPricePerSqm": 3333,
+        "listSalesPrice": 245000,
+        "listTotalMonthlyCost": 1446,
+        "monthlySavingsFromNegotiation": 88,
+        "mortgageMonthly": 833,
+        "mortgageStressMonthly": 995,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 40000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 8
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 3067,
+        "rahoitusvastike": 0,
+        "salesPrice": 225400,
+        "totalCashNeeded": 43381,
+        "totalInterestPaid": 114310,
+        "totalMonthlyCost": 1358,
+        "totalMonthlyCostStress": 1520,
+        "totalVastikeAndRunning": 525,
+        "transferTaxEur": 3381,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 40
+      },
+      "createdAt": "2026-12-07T21:58:09.501Z",
+      "id": "home_1796680689501_3wyqr0",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/618/2774618/0e76b9541118d347871c0e0e51d244c4/11c4f6233643b7070e07835bc8286e33/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/80546622",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+kph+s+p, Oulunkylä",
+      "totalScore": 75,
+      "updatedAt": "2026-12-07T21:58:09.501Z",
+      "url": "https://www.etuovi.com/kohde/80546622?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 4,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 19600,
+        "listDebtFreePrice": 245000,
+        "listSalesPrice": 245000,
+        "debtFreePrice": 225400,
+        "salesPrice": 225400,
+        "housingLoan": 0,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 185400,
+        "mortgageMonthly": 833,
+        "mortgageStressMonthly": 995,
+        "hoitovastike": 485,
+        "rahoitusvastike": 0,
+        "waterMonthly": 40,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 525,
+        "totalMonthlyCost": 1358,
+        "listTotalMonthlyCost": 1446,
+        "monthlySavingsFromNegotiation": 88,
+        "totalMonthlyCostStress": 1520,
+        "altKeepCompanyLoanMonthly": null,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3381,
+        "totalCashNeeded": 43381,
+        "pricePerSqm": 3067,
+        "listPricePerSqm": 3333,
+        "hoitovastikePerSqm": 6.6,
+        "totalInterestPaid": 114310
+      },
+      "liveScore": 77,
+      "maint": {
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "Güneye bakan camlı balkon, uç daire ferahlığı ve iyi kondisyon artı; ancak 57 m²'de 3 oda oldukça dar, sauna ve asansör yok.",
+            "score": 64
+          },
+          "financial_value": {
+            "reason": "4.384 €/m² fiyatı 1966 yapımı 57 m² bir ev için sınırda ama kendi arsası, düşük hoitovastike ve fiyata dahil otopark dengeyi sağlıyor.",
+            "score": 68
+          },
+          "neighborhood": {
+            "reason": "Reimarla'nın en sakin, güvenli ve yeşil müstakil ev ceplerinden biri; prestijli değil ama günlük yaşam için çok kaliteli.",
+            "score": 78
+          },
+          "plot_ownership": {
+            "reason": "Helsinki'de 3.671 m² kendi arsası (oma tontti) olması uzun vadede en büyük finansal güvence.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "Su boruları (2008), gider sukitus (2024), pencereler (2023-24), elektrik panosu ve ısı eşanjörü (2020) yapılmış; 5 yıllık PTS tertemiz.",
+            "score": 85
+          },
+          "transit_helsinki": {
+            "reason": "AB bölgesinde, Rautatientori'ye aktarmasız ~28 dakika ve Raide-Jokeri 15'e yakın konumda.",
+            "score": 80
+          }
+        },
+        "financials": {
+          "area_sqm": 57,
+          "debt_free_price_eur": 249900,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "Metrekare fiyatı 4.384 €/m² ile 1966 yapımı bir rivitalo için ucuz değil, ancak Helsinki AB bölgesinde kendi arsası ve yapılmış büyük tadilatlar fiyatı destekliyor. Hoitovastike (4,75 €/m²) oldukça düşük fakat bunun ana sebebi bakım şirketinin olmaması. Fiyat zaten 259.900 €'dan 249.900 €'ya düşürülmüş; -%7 pazarlık (yaklaşık 232.400 €) biraz agresif kalsa da 57 m²'lik dar 3 oda planı ve bakım şirketi eksikliği koz olarak kullanılarak -%5 ila -%7 arası denemek kesinlikle mantıklı.",
+          "hoitovastike_eur": 270.75,
+          "housing_loan_eur": 10538.09,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Fiyata dahil (kendi girişinin hemen önünde 1 adet otopark yeri)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 213.75,
+          "sales_price_eur": 239361.91,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 25,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Yok (Asukkaat)",
+          "details": "İlanda bina bakımı (Huolto) doğrudan 'Asukkaat' olarak belirtilmiş. Profesyonel bir bakım şirketi (huoltoyhtiö) yok; kışın kar küreme (lumityöt), kumlama, yazın çim biçme ve bahçe bakımı site sakinleri tarafından yapılıyor. Kar küreme ve bina bakımıyla uğraşmak istemeyen alıcı için bu doğrudan büyük bir eksi.",
+          "label": "Osakkaat (Bakım şirketi yok, ev sahipleri yapıyor)",
+          "type": "osakkaat"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Ağırlıklı olarak orta/üst-orta gelirli Fin aileler, çiftler ve uzun süredir burada yaşayan emekliler oturuyor. Sosyal konut oranı bu sokakta çok düşük, okullar ve kreşler (Pitäjänmäen peruskoulu) ortalama-iyi seviyede.",
+          "negatives": [
+            "Pitäjänmäki/Reimarla genel olarak prestijli veya canlı bir semt değil, oldukça banliyö havasında",
+            "Büyük süpermarketler (K-Supermarket Konala, Lidl, Sello) yürüme mesafesinden ziyade araç veya toplu taşıma gerektiriyor"
+          ],
+          "positives": [
+            "Çıkmaz/sakin sokakta, müstakil evlerle çevrili huzurlu mikrolokasyon",
+            "Tali spor merkezi, golf sahası ve yeşil yürüyüş parkurlarına çok yakın",
+            "Sosyal konut ve istasyon çevresi karmaşasından uzak"
+          ],
+          "resale_liquidity": "Helsinki AB bölgesinde kendi arsasına sahip, tadilatları bitmiş bir rivitalo her zaman alıcı bulur. Ancak 57 m²'ye sıkıştırılmış 3 oda planı ve bakım şirketinin olmaması (asukkaat) ileride satarken bazı alıcıları eleyebilir.",
+          "safety_vibe": "Sokak ve çevresi akşamları son derece sakin ve güvenli. Doğu Helsinki veya büyük tren istasyonu meydanlarındaki gibi alkol/madde kaynaklı huzursuzluk bu sokakta yaşanmaz.",
+          "unfiltered_verdict": "Reimarla, Pitäjänmäki'nin müstakil ve sıra ev (pientalo) ağırlıklı, son derece sakin ve orta sınıf bir yerleşim cebidir. Sylvesterinkuja çıkmaz/yan sokak yapısıyla gürültüden tamamen uzak; hemen yakında sosyal konut (Heka) yoğunluğu veya akşamları rahatsızlık veren bir ostari atmosferi yok. Bölge lüks veya havalı değil, klasik bir Helsinki banliyösü ama aileler ve huzur arayanlar için gayet güvenli ve temiz bir mikrolokasyon. Tek dezavantajı Pitäjänmäki'nin genelinin biraz tekdüze ve kısmen ofis/sanayi bölgelerine komşu olması."
+        },
+        "plot": {
+          "details": "Site 3.671 m² büyüklüğünde kendi arsası (oma tontti) üzerinde yer alıyor. Arsa kirası veya gelecekte sözleşme yenileme kaynaklı ani aidat zıplaması riski bulunmuyor.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Sylvesterinkuja 12 H",
+          "area_sqm": 57,
+          "build_year": 1966,
+          "building_type": "Rivitalo",
+          "city": "Helsinki",
+          "condition_label": "İyi",
+          "district": "Reimarla",
+          "energy_class": "D2018",
+          "floor": "2/2 (Asansör yok, kendi dış merdiveni)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": false,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00370",
+          "rooms_layout": "3h+avok+kph+vh+lasitettu parveke",
+          "title": "3h+avok+kph+vh+lasitettu parveke, Reimarla"
+        },
+        "pros": [
+          "Oma tontti (kendi arsası) ve 4,75 €/m² ile çok düşük hoitovastike",
+          "Borular, giderler (sukitus), pencereler ve elektrik panosu dahil tüm büyük tadilatlar yapılmış",
+          "Kendi girişinin önünde fiyata dahil otopark ve güneye bakan geniş camlı balkon",
+          "Helsinki AB bölgesinde sakin, güvenli ve yeşil bir sokakta yer alması"
+        ],
+        "questions_to_ask": [
+          "Kar küreme (lumityöt) ve çim biçme işleri site sakinleri arasında tam olarak nasıl bölüşülüyor, dışarıdan hizmet alma planı var mı?",
+          "1966 yapımı saç çatı şimdiye kadar sadece boyanmış; çatının tamamen yenilenmesi ne zaman öngörülüyor?",
+          "57 m²'lik alanın mevcut SFS 5139 standardına göre gerçek ölçümü yapıldı mı ve iki yatak odasının net ölçüleri nedir?"
+        ],
+        "red_flags": [
+          "Bakım şirketi YOK (Huolto: Asukkaat) — kar küreme (lumityöt) ve bahçe bakımı tamamen ev sahiplerinin sırtında",
+          "57 m² alan 3 oda (3h) için oldukça sıkışık ve 1992 öncesi bina olduğu için resmi metrekare kontrol edilmemiş",
+          "Sauna yok ve 2. kata sadece kendi dış merdiveninden çıkılıyor (asansör yok)"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "Baza (sokkeli) ve baca bakımı 2018'de yapıldı; 2025-2028 arasında rutin bakım boyası planlanıyor.",
+            "status": "done",
+            "year": "2018"
+          },
+          "overall_risk": "low",
+          "putkiremontti": {
+            "note": "Kullanım suyu boruları 2008'de yenilendi, ana giderler 2024'te sukitus (içten kaplama) ile onarıldı.",
+            "status": "done",
+            "year": "2008 / 2024"
+          },
+          "roof": {
+            "note": "Saç çatı 2013 ve 2019'da boyandı, güvenlik ekipmanları eklendi; tam yenileme yapılmadığı için uzun vadede takip edilmeli.",
+            "status": "done",
+            "year": "2019"
+          },
+          "summary": "1966 yapımı bir bina için kritik büyük tadilatların neredeyse tamamı yapılmış durumda. Önümüzdeki 5 yıllık PTS planında bütçeyi sarsacak büyük bir harcama görünmüyor.",
+          "upcoming_major": [],
+          "windows_doors": {
+            "note": "Pencereler 2023-2024'te, dış kapılar 2014'te, balkon kapıları 2012'de yenilendi.",
+            "status": "done",
+            "year": "2023-2024"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 28,
+          "primary_lines": "Bussi 32/37/200 (Kokkokallio/Konalantie), A/L banliyö treni (Pitäjänmäki), Raide-Jokeri 15",
+          "summary": "Kokkokallio otobüs durağına 5 dakika yürüyerek doğrudan otobüslerle yaklaşık 28-32 dakikada, ya da Pitäjänmäki tren istasyonuna ~12-14 dakika yürüyüp A trenine binerek toplam ~26 dakikada Rautatientori'ye ulaşılır. AB bilet bölgesinde olması büyük avantaj, ayrıca Raide-Jokeri 15 ile Espoo (Leppävaara/Keilaniemi) ve Itäkeskus bağlantısı çok güçlü.",
+          "transfers": 0,
+          "walking_minutes": 5
+        },
+        "verdict_summary": "Tadilatları bitmiş, kendi arsasına sahip ve sakin bir lokasyonda iyi bir aday; ancak bakım şirketi olmaması (kar küreme/bahçe işleri sakinlerde) alıcının temel kriteriyle doğrudan çelişiyor. Eğer kar küreme yükünü göze alıyorsanız 232.000-238.000 € bandından pazarlık edilerek alınabilir, aksi halde pas geçilmeli."
+      },
+      "analyzedAt": "2026-12-07T21:49:02.184Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1306,
+        "bankLoanAmount": 182407,
+        "debtFreePrice": 232407,
+        "discountAmountEur": 17493,
+        "discountPct": 7,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 271,
+        "hoitovastikePerSqm": 4.75,
+        "housingLoan": 10538,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 249900,
+        "listPricePerSqm": 4384,
+        "listSalesPrice": 239362,
+        "listTotalMonthlyCost": 1218,
+        "monthlySavingsFromNegotiation": 79,
+        "mortgageMonthly": 819,
+        "mortgageStressMonthly": 979,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 7
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 4077,
+        "rahoitusvastike": 214,
+        "salesPrice": 221869,
+        "totalCashNeeded": 53486,
+        "totalInterestPaid": 112465,
+        "totalMonthlyCost": 1140,
+        "totalMonthlyCostStress": 1300,
+        "totalVastikeAndRunning": 321,
+        "transferTaxEur": 3486,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 50
+      },
+      "createdAt": "2026-12-07T21:49:02.186Z",
+      "id": "home_1796680142186_bb6hc0",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/491/2307491/0e76b9541118d347871c0e0e51d244c4/3fba53937f96be1ecf078decf986194f/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/80438734",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+avok+kph+vh+lasitettu parveke, Reimarla",
+      "totalScore": 67,
+      "updatedAt": "2026-12-07T21:49:02.186Z",
+      "url": "https://www.etuovi.com/kohde/80438734?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 5,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 19992,
+        "listDebtFreePrice": 249900,
+        "listSalesPrice": 239362,
+        "debtFreePrice": 229908,
+        "salesPrice": 219370,
+        "housingLoan": 10538,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 189908,
+        "mortgageMonthly": 853,
+        "mortgageStressMonthly": 1019,
+        "hoitovastike": 271,
+        "rahoitusvastike": 214,
+        "waterMonthly": 50,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 321,
+        "totalMonthlyCost": 1174,
+        "listTotalMonthlyCost": 1263,
+        "monthlySavingsFromNegotiation": 90,
+        "totalMonthlyCostStress": 1340,
+        "altKeepCompanyLoanMonthly": 1340,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3449,
+        "totalCashNeeded": 43449,
+        "pricePerSqm": 4033,
+        "listPricePerSqm": 4384,
+        "hoitovastikePerSqm": 4.75,
+        "totalInterestPaid": 117090
+      },
+      "liveScore": 70,
+      "maint": {
+        "type": "osakkaat",
+        "penalty": 12,
+        "badgeText": "✕ Şirket Yok / Osakkaat (-12p)",
+        "pillClass": "pill-red",
+        "label": "Osakkaat (Bakım şirketi yok, ev sahipleri yapıyor)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "Köşe daire, 2 tuvalet, sauna, balkon, çitli arka bahçe ve 2026 mutfak/zemin yenilemesi güzel; ancak elektrikli ısıtma (E sınıfı) ve 2005 banyosu puan kırıyor.",
+            "score": 72
+          },
+          "financial_value": {
+            "reason": "2.969 €/m² fiyatı ve düşük hoitovastike'si kağıt üstünde iyi dursa da elektrikli ısıtma (~160 €/ay) ve 135 € ek aidat aylık nakit akışını şişiriyor; 2026 boru patlağı kredisi de cabası.",
+            "score": 58
+          },
+          "neighborhood": {
+            "reason": "Lansa sakin ve yeşil bir aile bölgesi, Sello'ya yakın; ancak Kilo'nun genel banliyö imajı orta segmentte kalıyor.",
+            "score": 70
+          },
+          "plot_ownership": {
+            "reason": "5.320 m² kendi arsası (oma tontti) üzerinde; kira artışı veya sözleşme yenileme riski sıfır.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "Çatı (2015) ve pencereler (2021) yapılmış olsa da 1985 yapımı borular 2026'da patlak vermiş ve 2029-2030 tesisat taraması yaklaşıyor; banyo da 21 yıllık.",
+            "score": 45
+          },
+          "transit_helsinki": {
+            "reason": "AB zonunda olması ve Kilo istasyonundan aktarmasız trenle ~27 dakikada Helsinki merkeze ulaşım sağlaması çok güçlü.",
+            "score": 84
+          }
+        },
+        "financials": {
+          "area_sqm": 80.5,
+          "debt_free_price_eur": 239000,
+          "estimated_extra_heating_monthly_eur": 160,
+          "financial_comment": "2.969 €/m² liste fiyatı ve 233,45 € hoitovastike ilk bakışta cazip görünse de aldatıcı: Doğrudan elektrikli ısıtma (E enerji sınıfı) kış aylarında faturayı ciddi şişirir ve yıllık ortalamada ~160 €/ay ek yük getirir. Ayrıca 135 €/ay sermaye/onarım aidatı (81 € korjausvastike + 54 € pääomavastike) ve 2026'daki su borusu patlağı için açılan 30.000 € limit kredisi mevcut. 1985 yapımı tesisat riski ve elektrikli ısıtma düşünüldüğünde -%7 pazarlık hedefi (~222.000 €) kesinlikle gerçekçi ve masaya konulması gereken makul bir tekliftir.",
+          "hoitovastike_eur": 233.45,
+          "housing_loan_eur": 3594.37,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Elektrikli araç şarj altyapısı hazır, aylık otopark ücreti ilanda belirtilmemiş",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 135,
+          "sales_price_eur": 235405.63,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 11,
+          "water_included": false
+        },
+        "maintenance": {
+          "company_name": "Belirtilmemiş",
+          "details": "İlanda kiinteistönhoito / huoltoyhtiö bilgisi yer almıyor. 1980'ler Espoo rivitalolarında ana yollar bakım şirketinde olsa bile kendi bahçenizin ve kapı önünüzün kar küreme (lumityöt) ve çim biçme işi genellikle ev sahibine (osakkaat) kalır; ayrıca ortak talkoot kültürü olabilir. Teklif vermeden önce isännöitsijäntodistus üzerinden mutlaka teyit edilmeli.",
+          "label": "Bilinmiyor (İlanda belirtilmemiş)",
+          "type": "unknown"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Lansa tarafında ağırlıklı olarak çocuklu aileler, orta gelirli beyaz yakalılar ve uzun süredir burada yaşayan emekliler oturur. Sosyal konut (Espoon Asunnot) yoğunluğu Kilo'nun istasyon ve Kilonkallio taraflarında daha fazladır, Lansa daha çok mülk sahiplerinden oluşur.",
+          "negatives": [
+            "Kilo istasyon çevresi estetik olarak eski ve biraz kasvetli bir banliyö havasında",
+            "Espoo'nun yüksek prestijli semtlerinden değil; değer artışı sınırlı kalır",
+            "Turunväylä ve Kehä II ana arterlerine yakınlık nedeniyle dış mekanlarda zaman zaman arka plan trafik uğultusu hissedilebilir"
+          ],
+          "positives": [
+            "Lansa, Kilo'nun en sakin, yeşil ve alçak katlı aile dostu mikrolokasyonu",
+            "Sello AVM'ye ve Leppävaara spor/yüzme tesislerine sadece 2 km mesafe",
+            "Yürüme mesafesinde kreşler, okullar, K-Market ve orman/yürüyüş parkurları"
+          ],
+          "resale_liquidity": "Kendi arsası, köşe daire olması ve AB zonundaki tren istasyonuna yürüme mesafesi nedeniyle ailelerden talep görür. Ancak doğrudan elektrikli ısıtma ve yaklaşan tesisat yenileme riski nedeniyle ileride satarken alıcılar fiyat kırmaya çalışacaktır.",
+          "safety_vibe": "Lansantie ve Lansa içi akşamları son derece sakin ve güvenlidir, belirgin bir asayiş sorunu yoktur. Kilo tren istasyonu çevresi ve Kilon terveysasema (yetişkin ruh sağlığı/bağımlılık kliniği de barındırır) civarı akşam saatlerinde biraz daha sevimsiz ve ıssız hissettirebilir ama ciddi bir tehlike bölgesi değildir.",
+          "unfiltered_verdict": "Kilo genel olarak Espoo'nun biraz yorgun, karışık bir banliyö istasyon semtidir; ancak Lansantie'nin bulunduğu Lansa tarafı istasyonun etrafındaki 70'ler beton apartman bloklarından net şekilde ayrışır. Lansa daha yeşil, alçak katlı rivitalo ve müstakil ağırlıklı, ailelerin tercih ettiği sakin bir ceptir. Prestijli bir Espoo adresi (Tapiola/Westend gibi) değildir ama pratik, huzurlu ve Leppävaara/Sello'ya çok yakın bir orta sınıf banliyösüdür."
+        },
+        "plot": {
+          "details": "Site 5.320 m² büyüklüğünde kendi arsası (oma tontti) üzerinde kurulu. Arsa kirası veya gelecekte kira zıplaması riski bulunmuyor; bu durum evin en güçlü finansal dayanaklarından biri.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Lansantie 12",
+          "area_sqm": 80.5,
+          "build_year": 1985,
+          "building_type": "Rivitalo",
+          "city": "Espoo",
+          "condition_label": "İyi",
+          "district": "Kilo (Lansa)",
+          "energy_class": "E2018",
+          "floor": "1-2/2 (İki katlı, asansör yok)",
+          "has_balcony": true,
+          "has_elevator": false,
+          "has_sauna": true,
+          "heating_type": "Sähkölämmitys (Doğrudan elektrikli ısıtma)",
+          "postal_code": "02630",
+          "rooms_layout": "3h+k+s",
+          "title": "3h+k+s Rivitalo (Köşe Daire), Kilo / Lansa"
+        },
+        "pros": [
+          "Oma tontti (5.320 m² kendi arsası) — sıfır arsa kirası riski",
+          "HSL AB zonunda, aktarmasız trenle Helsinki merkeze ~27 dakika ulaşım",
+          "Köşe daire (päätyasunto), 2 tuvalet, sauna, balkon ve çitli özel arka bahçe",
+          "Çatı (2015), pencereler (2021), EV şarj altyapısı (2022) ve daire içi mutfak/zeminler (2026) yenilenmiş"
+        ],
+        "questions_to_ask": [
+          "Kiinteistönhoito (özellikle kışın kar küreme/lumityöt ve bahçe bakımı) tamamen profesyonel huoltoyhtiö tarafından mı yapılıyor, yoksa osakkaat/talkoot zorunluluğu var mı?",
+          "2026'daki 20.000 €'luk boru patlağı tam olarak nerede oldu (temiz su mu, ısıtma mı, ana hat mı) ve bu durum 2029-2030 tesisat yenilemesini öne çekecek mi?",
+          "Mevcut ev sahiplerinin yıllık toplam elektrik tüketimi kaç kWh (özellikle kış aylarındaki elektrik faturaları ne kadar tutuyor) ve ısı pompası (ilmalämpöpumppu) takılmasına site izin veriyor mu?"
+        ],
+        "red_flags": [
+          "1985 yapımı orijinal borular 2026'da patlak vermiş (20.000 € tamir için 30.000 € kredi limiti açılmış) ve 2029-2030'da tesisat taraması var — büyük putkiremontti riski!",
+          "Doğrudan elektrikli ısıtma (sähkölämmitys) ve E2018 enerji sınıfı — kış aylarında yüksek elektrik faturaları",
+          "Bakım şirketi (huoltoyhtiö) ilanda belirtilmemiş — kar küreme (lumityöt) ve bahçe bakımının ev sahiplerine (osakkaat/talkoot) kalma riski yüksek",
+          "Banyo 2005 yapımı (21 yaşında, 2027'de KPH taraması var) ve asbest taraması (asbestikartoitus) yapılmamış"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2010'da ahşap kısımlar ve derzler yapılmış; 2026-27'de beton eleman derz yenilemesi (elementtien saumaus) ve 2027'de ahşap bakımı planlı.",
+            "status": "planned",
+            "year": "2026-2027"
+          },
+          "overall_risk": "high",
+          "putkiremontti": {
+            "note": "Yapılmamış (Büyük risk!). 1985 yapımı orijinal borular 2026'da patlak vermiş (20.000 € tamir için 30.000 € kredi limiti açılmış). 2029-2030'da boru/kanalizasyon taraması var; ileride 500-1.200 €/m² (40.000-95.000 €) bandında tadilat riski taşıyor.",
+            "status": "needed_risk",
+            "year": null
+          },
+          "roof": {
+            "note": "Keçe (huopa) çatı 2015'te yenilenmiş, 2025'te çatı yağmur suyu sistemleri onarılmış.",
+            "status": "done",
+            "year": "2015"
+          },
+          "summary": "Çatı (2015) ve pencereler (2021) yenilenmiş olsa da bina 1985 yapımı ve 41 yıllık orijinal su/kanalizasyon tesisatına sahip. 2026'da zaten 20.000 € masraflı bir boru patlağı (putkirikko) yaşanmış ve 2029-2030 için tesisat taraması planlanmış; yani orta vadede büyük bir putkiremontti faturası kapıda.",
+          "upcoming_major": [
+            "2026 boru patlağı onarımı (20.000 € tahmin, 30.000 € limit kredisi ile)",
+            "2026-2027 beton eleman derz yenilemesi (elementtien saumaus)",
+            "2027 ahşap yüzey bakımı ve banyo (KPH) durum taraması",
+            "2029-2030 su borusu ve kanalizasyon taraması (muhtemel putkiremontti başlangıcı)"
+          ],
+          "windows_doors": {
+            "note": "Pencereler 2021'de yenilenmiş; dış kapılar 2005, arka kapılar 2004'te değişmiş.",
+            "status": "done",
+            "year": "2021"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 27,
+          "primary_lines": "E ve U banliyö trenleri (Kilo istasyonu), 100 m'de Leppävaara–Tapiola–Matinkylä otobüs hattı",
+          "summary": "Kilo tren istasyonuna yaklaşık 700-800 m (9-10 dk) yürüyüş sonrası E veya U trenleriyle aktarmasız 15-16 dakikada Helsinki Rautatientori'ye ulaşılır. Toplam kapıdan kapıya süre 26-28 dakikadır. HSL AB bilet bölgesinde yer alması Espoo için büyük bir aylık maliyet avantajıdır.",
+          "transfers": 0,
+          "walking_minutes": 10
+        },
+        "verdict_summary": "Oma tontti, AB zonu direkt tren bağlantısı ve 2026'da kozmetik olarak yenilenmiş köşe rivitalo planı cazip; ancak doğrudan elektrikli ısıtma ve 2026'da patlak vermiş 1985 yapımı tesisat ciddi bir maliyet bombası. Bakım şirketi (kar küreme) durumunu teyit etmeden ve -%7 hedefiniz olan ~220.000-222.000 € bandına indirmeden bu fiyattan alınmamalı."
+      },
+      "analyzedAt": "2026-12-07T21:43:41.930Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1308,
+        "bankLoanAmount": 172270,
+        "debtFreePrice": 222270,
+        "discountAmountEur": 16730,
+        "discountPct": 7,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 160,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 233,
+        "hoitovastikePerSqm": 2.9,
+        "housingLoan": 3594,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 239000,
+        "listPricePerSqm": 2969,
+        "listSalesPrice": 235406,
+        "listTotalMonthlyCost": 1264,
+        "monthlySavingsFromNegotiation": 75,
+        "mortgageMonthly": 774,
+        "mortgageStressMonthly": 925,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 7
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2761,
+        "rahoitusvastike": 135,
+        "salesPrice": 218676,
+        "totalCashNeeded": 53334,
+        "totalInterestPaid": 106215,
+        "totalMonthlyCost": 1189,
+        "totalMonthlyCostStress": 1340,
+        "totalVastikeAndRunning": 415,
+        "transferTaxEur": 3334,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 22
+      },
+      "createdAt": "2026-12-07T21:43:41.932Z",
+      "id": "home_1796679821932_7b3fy2",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/792/2777792/0e76b9541118d347871c0e0e51d244c4/c03169e2b0c25f1d88f37c7a724aacb6/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/21788246",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+s Rivitalo (Köşe Daire), Kilo / Lansa",
+      "totalScore": 64,
+      "updatedAt": "2026-12-07T21:43:41.932Z",
+      "url": "https://www.etuovi.com/kohde/21788246?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 6,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 19120,
+        "listDebtFreePrice": 239000,
+        "listSalesPrice": 235406,
+        "debtFreePrice": 219880,
+        "salesPrice": 216286,
+        "housingLoan": 3594,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 179880,
+        "mortgageMonthly": 808,
+        "mortgageStressMonthly": 966,
+        "hoitovastike": 233,
+        "rahoitusvastike": 135,
+        "waterMonthly": 22,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 160,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 415,
+        "totalMonthlyCost": 1223,
+        "listTotalMonthlyCost": 1309,
+        "monthlySavingsFromNegotiation": 86,
+        "totalMonthlyCostStress": 1381,
+        "altKeepCompanyLoanMonthly": 1342,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3298,
+        "totalCashNeeded": 43298,
+        "pricePerSqm": 2731,
+        "listPricePerSqm": 2969,
+        "hoitovastikePerSqm": 2.9,
+        "totalInterestPaid": 110907
+      },
+      "liveScore": 66,
+      "maint": {
+        "type": "unknown",
+        "penalty": 4,
+        "badgeText": "? Şirket Belirsiz (-4p)",
+        "pillClass": "pill-yellow",
+        "label": "Bilinmiyor (İlanda belirtilmemiş)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "2025'te Dekton tezgah, Siemens Studioline cihazlar, şarap dolabı ve yenilenmiş banyo/sauna ile lüks seviyede taşınmaya hazır.",
+            "score": 88
+          },
+          "financial_value": {
+            "reason": "2.602 €/m² fiyat ve 421 € aidat 98 m² yenilenmiş ev için makul, ancak 2029 putkiremontti faturası fiyatı gölgeliyor.",
+            "score": 72
+          },
+          "neighborhood": {
+            "reason": "Kendi sokağı sakin ve yeşil bir aile bölgesi ama hemen dibindeki Jakomäki ve Länsimäki komşuluğu algıyı ve likiditeyi aşağı çekiyor.",
+            "score": 62
+          },
+          "plot_ownership": {
+            "reason": "5.020 m² kendi arsası (oma tontti) büyük avantaj, kira artışı riski sıfır.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "Daire içi 2025'te harika yenilenmiş olsa da 1978 binada 2029 site geneli putkiremontti, 2030 asbestli çatı işi ve 2024 taşıyıcı yapı su hasarı geçmişi büyük risk.",
+            "score": 45
+          },
+          "transit_helsinki": {
+            "reason": "Yürüyerek tek tren/metro imkanı yok; Rautatientori için otobüs+metro aktarması (yaklaşık 40 dk) ve ABC bileti gerekiyor.",
+            "score": 35
+          }
+        },
+        "financials": {
+          "area_sqm": 98,
+          "debt_free_price_eur": 255000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "2.602 €/m² fiyat ve 4,30 €/m² (421,40 €/ay) aidat, kendi arsası üzerinde ve 2025'te lüks malzemelerle yenilenmiş 98 m² bir rivitalo için ilk bakışta makul görünüyor. Ancak 2029'da planlanan site geneli boru tadilatı (putkiremontti) ve 2030 asbestli çatı izolasyonu faturası yaklaştığı için -%8 pazarlık hedefi (yaklaşık 234.600 €) kesinlikle gerçekçi ve masada tutulması gereken bir tekliftir; satıcı 2025 tadilatına çok harcadığı için direnebilir ama 235-242 bin € bandı adil değerdir.",
+          "hoitovastike_eur": 421.4,
+          "housing_loan_eur": 0,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Otopark 15 €/ay (boş yer yok ama sırada da kimse yok, eski malikten devralınıyor). EV şarjı yok.",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 0,
+          "sales_price_eur": 255000,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 22,
+          "water_included": false
+        },
+        "finnish_checks": {
+          "building_units_count": null,
+          "company_rental_income": "Yok / Belirtilmemiş",
+          "ev_charging_and_parking": "20 direkli (tolppa) ve 2 normal park yeri var (15 €/ay). Şu an elektrikli araç şarjı yasak/mümkün değil; 2028'de sadece 2 adet ortak şarj noktası planlanıyor.",
+          "hitas_or_restricted": "no",
+          "lunastuslauseke": "no",
+          "nearby_construction_risk": "İmar planı (asemakaava) oturmuş bir pientalo bölgesi, yakın çevrede manzarayı kapatacak büyük bir inşaat riski belirtilmemiş.",
+          "putki_method": "Belirtilmemiş (2029'da site geneli planlama başlıyor; daire içi 2025'te yenilenmiş)",
+          "structural_notes": "1978 yapımı ahşap rivitalo olduğu için 'valesokkeli' (gizli temel/nem riski) mutlaka 2024 kuntoarvio raporundan kontrol edilmelidir. 1994 öncesi bina olduğu için asbest mevcuttur (2030 çatı izolasyonunun asbest çalışması olacağı PTS'de açıkça yazıyor). 2024'te banyoda taşıyıcı yapılara inen su hasarı yaşanmış ve onarılmış; banyo ve su yalıtımı 2025'te sıfırlandığı için ıslak hacim yeni.",
+          "structural_risk": "high",
+          "yhtiolaina_notes": "Şu an site borcu (0 €) olmaması harika ve yaklaşık 20 dairelik (20 otopark) orta ölçekli bir site. Ancak 2029-2031 arasında gelecek site geneli putkiremontti ve 2030 asbestli çatı işi ciddi bir yeni yhtiölaina yükü getirecek.",
+          "yhtiolaina_risk": "medium"
+        },
+        "maintenance": {
+          "company_name": "Belirtilmemiş (Huoltoyhtiö)",
+          "details": "İlanda genel bakımın profesyonel bakım şirketi (huoltoyhtiö) tarafından yapıldığı belirtilmiş. Ancak bu bir rivitalo olduğu için, ortak yolların kar küremesi şirkette olsa da kendi çitli ön/arka bahçenizin kar temizliği, çim/bitki bakımı ve teras bakımı yine size kalacaktır.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Rajakylä'nın kendi içi orta gelirli aileler, yaşlılar ve bahçeli ev arayanlardan oluşur; sosyal konut oranı komşu Jakomäki ve Länsimäki'ye kıyasla çok düşüktür. Yine de Doğu Vantaa'nın genel algısı Espoo veya Batı/Kuzey Helsinki kadar prestijli değildir.",
+          "negatives": [
+            "Sosyal sorunlarıyla bilinen Jakomäki ve Länsimäki'ye yürüyüş mesafesinde sınır komşusu",
+            "Yürüme mesafesinde kaliteli market/restoran seçeneği yok; arabasız günlük hayat zor"
+          ],
+          "positives": [
+            "Kendi içinde çok sakin, yeşil ve tamamen alçak katlı (pientalo) bir sokak",
+            "Kehä III ve Lahdenväylä (E75) otoyollarına araçla çok hızlı çıkış, havalimanına 15 dk"
+          ],
+          "resale_liquidity": "Orta-düşük. Uygun fiyatlı 4 odalı ve yenilenmiş rivitalo arayan, özel aracı olan aileler için caziptir; ancak raylı sistem eksikliği ve yaklaşan 2029 putkiremontti süreci ileride satarken alıcı kitlesini daraltacaktır.",
+          "safety_vibe": "Seiväspolku ve Rajakylä'nın pientalo kısmı akşamları sessiz ve güvenlidir. Ancak yakındaki Jakomäki alışveriş merkezi ve Mellunmäki metro istasyonu çevresi akşam saatlerinde alkol/madde kullanımı ve huzursuzluk açısından bölgenin en zayıf noktalarıdır.",
+          "unfiltered_verdict": "Rajakylä, Doğu Vantaa'da Helsinki sınırına yapışık, kendi içinde oldukça sakin, yeşil ve müstakil/rivitalo ağırlıklı bir aile mahallesidir; Seiväspolku da gürültüden uzak, huzurlu bir sokaktır. Ancak madalyonun diğer yüzü coğrafi komşuluktur: hemen 1,4 km ötede Helsinki'nin en sorunlu ve Heka (sosyal konut) yoğunluğu en yüksek bölgelerinden Jakomäki, diğer yanda ise Länsimäki ve Kontula/Mellunmäki hattı yer alır. Kendi sokağınızda sorun yaşamazsınız ama günlük market (S-market Jakomäki) veya metro (Mellunmäki) kullanırken Doğu Helsinki/Vantaa'nın o sert, dağınık ve düşük gelirli profiliyle doğrudan temas edersiniz."
+        },
+        "plot": {
+          "details": "Site 5.020 m² büyüklüğünde kendi arsasına (oma tontti) sahip. Arsa kirası veya kira sözleşmesi yenileme zammı riski bulunmuyor.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Seiväspolku 3 As",
+          "area_sqm": 98,
+          "build_year": 1978,
+          "building_type": "Rivitalo",
+          "city": "Vantaa",
+          "condition_label": "İyi",
+          "district": "Rajakylä",
+          "energy_class": "E2018",
+          "floor": "2/2 (Asansör yok)",
+          "has_balcony": false,
+          "has_elevator": false,
+          "has_sauna": true,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "01280",
+          "rooms_layout": "4h+k+wc/kht+kph/wc+s+vh+ulkovarasto+piha",
+          "title": "4h+k+s Rivitalo, Rajakylä"
+        },
+        "pros": [
+          "2025'te sıfırlanmış üst düzey mutfak (Dekton, Siemens Studioline, şarap dolabı), banyo, sauna ve elektrik/su tesisatı",
+          "Oma tontti (kendi arsası) ve 98 m² için düşük/makul aidat (421,40 €/ay, kaukolämpö dahil)",
+          "Sakin, yeşil pientalo sokağı ve güneybatı cepheli çitli/kapalı teraslı bahçe",
+          "Huoltoyhtiö (bakım şirketi) mevcut ve site borcu (yhtiölaina) şu an 0 €"
+        ],
+        "questions_to_ask": [
+          "2029'da planlanan site geneli putkiremontti yapıldığında, bu dairenin 2025'te yenilenen banyo ve boruları için site tarafından maliyet indirimi (hyvitys) yapılacak mı, yoksa tam pay mı ödenecek?",
+          "2024 yılında yapılan durum değerlendirme raporu (kuntoarvio) ve banyodaki taşıyıcı yapı su hasarının (kosteusvaurio) kurutma/onarım raporlarını görebilir miyiz; binada valesokkeli yapısı var mı?",
+          "Huoltoyhtiö tam olarak hangi kar küreme ve bahçe işlerini üstleniyor, daire sahiplerine kalan (talkoot/oma piha) yükümlülükler nelerdir?"
+        ],
+        "red_flags": [
+          "2029'da site geneli su/kanalizasyon yenileme (putkiremontti) planlaması başlıyor; daire içi yeni olsa bile ortak hatlar için ciddi maliyet çıkabilir",
+          "2024'te banyoda taşıyıcı yapılara (kantavat rakenteet) kadar inen nem/su hasarı yaşanmış",
+          "2030'da 3 binanın çatı arası izolasyonu asbest çalışması (asbestityö) olarak yapılacak",
+          "Tek tren/metro ile Helsinki merkeze ulaşım yok (otobüs + metro aktarması ve ABC zonu şart)",
+          "1978 ahşap rivitalo (valesokkeli riski) ve elektrikli araç şarj imkanı şu an yok"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "Ahşap cephe geçmişi ve durumu ilanda belirtilmemiş.",
+            "status": "unknown",
+            "year": null
+          },
+          "overall_risk": "high",
+          "putkiremontti": {
+            "note": "Daire içi borular 2025'te yenilenmiş olsa da 2029'da site geneli (taloyhtiö) boru tadilatı planlaması başlıyor; ortak hatlar için ciddi pay (yhtiölaina) çıkacak.",
+            "status": "planned",
+            "year": "2029 (planlama)"
+          },
+          "roof": {
+            "note": "Beşik sac çatı (harjakatto/pelti). 2030'da 3 binanın çatı arası ek izolasyonu asbest çalışması olarak planlanmış.",
+            "status": "planned",
+            "year": "2030"
+          },
+          "summary": "Dairenin içi 2025'te üst düzey malzemelerle (Siemens Studioline, Dekton, yeni banyo/sauna/tesisat) yenilenmiş olsa da bina 1978 yapımı ve en büyük masraf kapıda: 2029'da site geneli su ve kanalizasyon tesisatı yenileme (putkiremontti) planlaması, 2030'da ise asbest çalışması gerektiren çatı izolasyonu var. Ayrıca 2024'te dairenin banyosunda taşıyıcı yapılara kadar inen bir su hasarı yaşanmış ve onarılmış.",
+          "upcoming_major": [
+            "2029: Site geneli su ve kanalizasyon sistemi yenileme (putkiremontti) planlaması (inşaat muhtemelen 2030-2031)",
+            "2030: 3 binanın çatı arası ek ısı yalıtımı (asbest çalışması olarak yapılacak)",
+            "2028: 2 adet elektrikli araç şarj noktası kurulumu"
+          ],
+          "windows_doors": {
+            "note": "2026'da dış kapıların verniklenmesi ve tekmelik sacları (potkupellit) planlanmış; pencere yenileme geçmişi belirsiz.",
+            "status": "planned",
+            "year": "2026"
+          }
+        },
+        "transit": {
+          "hsl_zone": "ABC",
+          "is_direct": false,
+          "is_direct_train": false,
+          "minutes_to_rautatientori": 40,
+          "primary_lines": "Seivästie otobüs durağı (2 dk) → Mellunmäki M2 Metro (1 aktarma)",
+          "rail_type": "transfer_required",
+          "station_name": "Mellunmäki metro (otobüsle aktarma)",
+          "summary": "Yürüme mesafesinde ne tren ne de metro istasyonu var. Helsinki Rautatientori'ye gitmek için önce otobüse binip Mellunmäki metrosuna (veya Tikkurila trenine) aktarma yapmanız gerekiyor; toplam yolculuk yaklaşık 38-45 dakika sürüyor ve Vantaa (C zonu) olduğu için daha pahalı olan ABC bileti gerekiyor.",
+          "transfers": 1,
+          "walking_minutes": 2
+        },
+        "verdict_summary": "İçi 2025'te lüks seviyede yenilenmiş, kendi arsasında çok şık bir rivitalo; ancak yürüyerek tek tren/metro ulaşımının olmaması ve 2029'da kapıda bekleyen site geneli putkiremontti bu evi hedefleriniz açısından riskli kılıyor. İlla düşünülüyorsa, 2024 su hasarı raporu ve 2029 boru tadilatının bu daireye maliyeti (hyvitys olup olmayacağı) netleştirilip en az -%8 pazarlıkla 235.000 € bandında zorlanmalıdır."
+      },
+      "analyzedAt": "2026-12-07T22:12:41.119Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": null,
+        "bankLoanAmount": 194600,
+        "debtFreePrice": 234600,
+        "discountAmountEur": 20400,
+        "discountPct": 8,
+        "effectiveDownPayment": 40000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 421,
+        "hoitovastikePerSqm": 4.3,
+        "housingLoan": 0,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 255000,
+        "listPricePerSqm": 2602,
+        "listSalesPrice": 255000,
+        "listTotalMonthlyCost": 1431,
+        "monthlySavingsFromNegotiation": 92,
+        "mortgageMonthly": 874,
+        "mortgageStressMonthly": 1045,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 40000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 8
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2394,
+        "rahoitusvastike": 0,
+        "salesPrice": 234600,
+        "totalCashNeeded": 43519,
+        "totalInterestPaid": 119983,
+        "totalMonthlyCost": 1339,
+        "totalMonthlyCostStress": 1510,
+        "totalVastikeAndRunning": 465,
+        "transferTaxEur": 3519,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 44
+      },
+      "createdAt": "2026-12-07T22:12:41.123Z",
+      "id": "home_1796681561124_6zubl7",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/32/2663032/0e76b9541118d347871c0e0e51d244c4/3f1b1f6b4389794668cbb9b1548e83e4/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/80523970",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "4h+k+s Rivitalo, Rajakylä",
+      "totalScore": 63,
+      "updatedAt": "2026-12-07T22:12:41.123Z",
+      "url": "https://www.etuovi.com/kohde/80523970",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 7,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 20400,
+        "listDebtFreePrice": 255000,
+        "listSalesPrice": 255000,
+        "debtFreePrice": 234600,
+        "salesPrice": 234600,
+        "housingLoan": 0,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 194600,
+        "mortgageMonthly": 874,
+        "mortgageStressMonthly": 1045,
+        "hoitovastike": 421,
+        "rahoitusvastike": 0,
+        "waterMonthly": 44,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 465,
+        "totalMonthlyCost": 1339,
+        "listTotalMonthlyCost": 1431,
+        "monthlySavingsFromNegotiation": 92,
+        "totalMonthlyCostStress": 1510,
+        "altKeepCompanyLoanMonthly": null,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3519,
+        "totalCashNeeded": 43519,
+        "pricePerSqm": 2394,
+        "listPricePerSqm": 2602,
+        "hoitovastikePerSqm": 4.3,
+        "totalInterestPaid": 119983
+      },
+      "liveScore": 63,
+      "maint": {
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
+      },
+      "transitMeta": {
+        "railType": "transfer_required",
+        "badgeText": "🔁 Aktarmalı (1)",
+        "pillClass": "pill-red",
+        "isDirectRail": false
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "Mutfak 2024'te yenilenmiş, 3 yatak odası yukarıda, geniş teras, sauna ve kiler gibi aileye uygun iyi bir 97 m² yerleşimi vardır.",
+            "score": 75
+          },
+          "financial_value": {
+            "reason": "m² fiyatı 2.876 € ile erişilebilir görünse de 769 €/ay gibi fahiş bir vastike yükü vardır; bu durum evin nakit akışını ve yatırım cazibesini boğmaktadır.",
+            "score": 58
+          },
+          "neighborhood": {
+            "reason": "Malminkartano başkentin en problemli ve Heka yoğun semtlerindendir; sitedeki kundaklama kaydı ve istasyon çevresi güvenlik zafiyeti puanı düşürür.",
+            "score": 42
+          },
+          "plot_ownership": {
+            "reason": "Helsinki Belediyesi kiralık arsasıdır ancak 2045'e kadar sözleşmesi olduğundan önümüzdeki 20 yıl kira artış şoku riski düşüktür.",
+            "score": 70
+          },
+          "renovations_building": {
+            "reason": "Taban viemäri ve drenajlar yapılmış ancak 2027'de kaukolämpökeskus ve viemärisukitus masrafları kapıda; kullanım suyu boruları da izlenmelidir.",
+            "score": 64
+          },
+          "transit_helsinki": {
+            "reason": "İstasyona 11 dk yürüyüş sonrası merkeze 15 dakikada direkt P/I banliyö treni bağlantısı vardır ve AB bilet zonundadır.",
+            "score": 82
+          }
+        },
+        "financials": {
+          "area_sqm": 97,
+          "debt_free_price_eur": 279000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "Fiyat/m² (yaklaşık 2.876 €/m²) Malminkartano ortalamasına göre makul görünse de toplam aylık aidat (hoitovastike 532 € + rahoitusvastike 237 € = 769 €/ay) 97 m² bir sıra ev için oldukça ağırdır. Kredi taksiti ve 2 kişilik su eklendiğinde aylık nakit çıkışı yaklaşık 1.850 € civarına ulaşır; bu da getiri ve bütçe dengesini zorlar.",
+          "hoitovastike_eur": 532,
+          "housing_loan_eur": 21159,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "10 €/ay (yeterli sayıda boş yer mevcut)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 237.27,
+          "sales_price_eur": 257841,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 27,
+          "water_included": false
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Bölgede dar gelirli kiralık Heka sakinleri, göçmen aileler ve bütçesi merkeze yetmeyenler yoğunluktadır. Yerel okulların S2 (anadili Fince olmayan öğrenci) oranı çok yüksektir; eğitim odaklı orta-üst gelirli aileler bu bölgeyi genellikle tercih etmez.",
+          "negatives": [
+            "Semtin kötü şöhreti, yüksek sosyal konut oranı ve zayıf okul profili",
+            "İstasyon çevresindeki madde bağımlılığı/güvenlik sorunları ve sitede yaşanmış kundaklama vakası",
+            "Aylık toplam aidat yükünün (769 €/ay) bölge ve m² standardına göre çok yüksek olması",
+            "Gelecekte yeniden satışın (resale) yavaş ve prim potansiyelinin sınırlı olması"
+          ],
+          "positives": [
+            "Kannelmäen liikuntapuisto ve Mätäjoki yeşil alanlarına çok yakın",
+            "İki katlı, geniş (97 m²), teraslı ve müstakil yaşam hissi sunan plan",
+            "Kannelmäki ve Malminkartano tren istasyonlarına yürüme mesafesinde"
+          ],
+          "resale_liquidity": "Likidite düşüktür. Malminkartano'da mülk değer artışı Helsinki geneline kıyasla geri kalmaktadır; acil satışta ciddi fiyat kırmak gerekir, sermaye kazancı potansiyeli zayıftır.",
+          "safety_vibe": "Juustenintie sokağı nispeten sakin müstakil/sıra ev dokusuna yakındır; ancak 10 dakika yürüme mesafesindeki Malminkartano tren istasyonu ve çevresi özellikle karanlık saatlerde tekinsizdir. Kundaklama vakası sitedeki asayiş riskini teyit etmektedir.",
+          "unfiltered_verdict": "Malminkartano, Helsinki'nin sosyoekonomik profili en düşük, Heka (sosyal konut) ve göçmen yoğunluğunun en yüksek olduğu banliyölerinden biridir. Tren istasyonu ve hemen yanındaki meydan (ostari çevresi) akşamları alkol, uyuşturucu ve huzursuzluk odaklıdır; nitekim sitede 2026 PTS'sinde çöp barınağının kundaklanma (tuhopoltto) sonucu yenileneceği açıkça yazılmıştır. Juustenintie mikrolokasyon olarak istasyonun hemen dibinde olmayıp Kannelmäki spor parkına yakın daha sakin bir aks üzerindedir, ancak semtin genel imajı ve okul profili zayıftır."
+        },
+        "plot": {
+          "details": "Arsa Helsinki Belediyesi'ne aittir ve kira sözleşmesi 31.12.2045 tarihine kadar geçerlidir. Yakın vadeli (2035 öncesi) bir kira patlaması riski yoktur; arsa kirası aylık hoitovastike içerisine dahildir.",
+          "lease_end_year": 2045,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "vuokra",
+          "type_label": "Helsingin kaupungin vuokratontti (Belediye kiralık arsa)"
+        },
+        "property": {
+          "address": "Juustenintie 1",
+          "area_sqm": 97,
+          "build_year": 1981,
+          "building_type": "Rivitalo",
+          "city": "Helsinki",
+          "condition_label": "İyi",
+          "district": "Malminkartano",
+          "energy_class": "D (2018)",
+          "floor": "1-2/2",
+          "has_balcony": false,
+          "has_elevator": false,
+          "has_sauna": true,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00410",
+          "rooms_layout": "4h + k + kph + s + wc",
+          "title": "4h+k+kph+s+wc, Malminkartano"
+        },
+        "pros": [
+          "2024 yılında tamamen yenilenmiş mutfak ve bakımlı iç mekan",
+          "Geniş özel teras alanı ve site içi hobi ekim parseli imkanı",
+          "P ve I banliyö trenleriyle Helsinki merkeze aktarmasız 15 dakikalık demiryolu bağlantısı",
+          "Arsa kira sözleşmesinin 2045'e kadar güvencede olması"
+        ],
+        "questions_to_ask": [
+          "Hoitovastike'nin 532 € (5,48 €/m²) gibi çok yüksek bir seviyede olmasının ana sebebi nedir; bu tutar içinde hangi olağandışı giderler var?",
+          "2027 yılı için planlanan kaukolämpökeskus yenilemesi ve viemäreiden sukitus projelerinin daire başına tahmini borç payı (velkaosuus) ne kadar hesaplanmaktadır?",
+          "2026 yılında kundaklama (tuhopoltto) sonucu yanan jätekatos masrafı sigortadan karşılanabildi mi, sitede güvenlik kamerası veya ekstra asayiş önlemi alındı mı?"
+        ],
+        "red_flags": [
+          "Aylık toplam yhtiövastike 769,27 € olup 97 m² bir ev için aşırı yüksektir",
+          "Sitenin geçmiş tadilat listesinde 'Jätekatosten uusinta tuhopolton seurauksena' (kundaklama) ibaresi yer almaktadır",
+          "2026-2027 yıllarında ısıtma merkezi yenilemesi ve boru sukitus işlemleri için yeni maliyet payları çıkacaktır",
+          "Malminkartano'nun yüksek göçmen ve Heka yoğunluğu nedeniyle okulların ve bölgenin likidite/değer artış performansı zayıftır"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2024'te ahşap cephe onarımı, tuğla havalandırması ve boya yapıldı. 2028'de sokkeli çatlak tamiri planlanıyor.",
+            "status": "done",
+            "year": "2024"
+          },
+          "overall_risk": "medium",
+          "putkiremontti": {
+            "note": "Taban kanalizasyonları 2019-2022'de yapıldı; daire içi viemärit için 2027'de sukitus (kaplama) ve banyo tadilatlarıyla parça parça yenileme planlanıyor. Kullanım suyu boruları izlenmeli.",
+            "status": "planned",
+            "year": "2027"
+          },
+          "roof": {
+            "note": "Sac çatı 2018'de boyandı ve bakımı yapıldı. 2028'de durum kontrolü ve bakım planlı.",
+            "status": "done",
+            "year": "2018"
+          },
+          "summary": "1981 yapımı sitede altyapı kısmen yenilenmiştir (2019-2022 arasında taban kanalizasyonları ve drenajlar yapıldı). Ancak daire içi dikey/yatay atık su boruları için 2027 sukitus (kaplama) planlanmaktadır ve kullanım suyu boruları (käyttövesiputket) henüz tam yenilenmemiştir. Kaukolämpökeskus değişimi 2027'de beklenmektedir.",
+          "upcoming_major": [
+            "2026: Çöp barınağının kundaklama (tuhopoltto) sonrası yeniden inşası",
+            "2026-2027: Kaukolämpökeskus (bölgesel ısıtma santrali) yenilenmesi ve ısıtma balans ayarı",
+            "2027: Kalan daire viemäri hatlarının sukitus (içten kaplama) işlemi",
+            "2028: Sokkeli (temel betonu) çatlak tamirleri ve dış kapı boyaları"
+          ],
+          "windows_doors": {
+            "note": "Pencereler ve teras kapıları 2005'te yenilendi (yaklaşık 20 yıllık, orta vadede conta/ayar ihtiyacı olabilir).",
+            "status": "done",
+            "year": "2005"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "minutes_to_rautatientori": 26,
+          "primary_lines": "I-juna ve P-juna (Kehärata)",
+          "summary": "Juustenintie'den Malminkartano veya Kannelmäki tren istasyonuna yürüyerek yaklaşık 10-12 dakikada ulaşılır. P veya I treni ile Helsinki Merkez Garı'na kesintisiz 14-15 dakikada varılır. Toplam kapıdan kapıya süre 25-27 dakikadır. AB zonu bileti geçerlidir ve pik saatlerde her 10 dakikada bir tren vardır.",
+          "transfers": 0,
+          "walking_minutes": 11
+        },
+        "verdict_summary": "İç mekan kalitesi, terası ve yenilenmiş mutfağı geniş aileler için cazip olsa da Malminkartano'nun sosyal profil zafiyeti ve 769 €/ay'ı bulan fahiş aylık vastike ciddi bir engeldir. Sadece semti ve istasyon dinamiğini bizzat bilip kabul edenler tarafından, fiyat en az 255.000 € veya altına sert pazarlık edilerek değerlendirilmelidir."
+      },
+      "analyzedAt": "2026-12-07T21:16:40.357Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1757,
+        "bankLoanAmount": 229000,
+        "debtFreePrice": 279000,
+        "effectiveDownPayment": 50000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 532,
+        "hoitovastikePerSqm": 5.48,
+        "housingLoan": 21159,
+        "isKiinteisto": false,
+        "mortgageMonthly": 1028,
+        "mortgageStressMonthly": 1229,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 50000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2876,
+        "rahoitusvastike": 237,
+        "salesPrice": 257841,
+        "totalCashNeeded": 54185,
+        "totalInterestPaid": 141192,
+        "totalMonthlyCost": 1614,
+        "totalMonthlyCostStress": 1815,
+        "totalVastikeAndRunning": 586,
+        "transferTaxEur": 4185,
+        "transferTaxRate": 0.015,
+        "waterIncluded": false,
+        "waterMonthly": 54
+      },
+      "createdAt": "2026-12-07T21:16:26.682Z",
+      "id": "home_1796678186682_l171sp",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/177/2736177/0e76b9541118d347871c0e0e51d244c4/0e561acf00a7a0eca4432aa71c942a03/ORIGINAL.jpeg",
+      "modelUsed": "gemini-3.8-flash",
+      "normalizedUrl": "https://www.etuovi.com/kohde/20751836",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "4h+k+kph+s+wc, Malminkartano",
+      "totalScore": 62,
+      "updatedAt": "2026-12-07T21:16:40.363Z",
+      "url": "https://www.etuovi.com/kohde/20751836?haku=M2630017250&utm_source=chatgpt.com",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 8,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 22320,
+        "listDebtFreePrice": 279000,
+        "listSalesPrice": 257841,
+        "debtFreePrice": 256680,
+        "salesPrice": 235521,
+        "housingLoan": 21159,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 216680,
+        "mortgageMonthly": 973,
+        "mortgageStressMonthly": 1163,
+        "hoitovastike": 532,
+        "rahoitusvastike": 237,
+        "waterMonthly": 54,
+        "waterIncluded": false,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 586,
+        "totalMonthlyCost": 1559,
+        "listTotalMonthlyCost": 1659,
+        "monthlySavingsFromNegotiation": 100,
+        "totalMonthlyCostStress": 1749,
+        "altKeepCompanyLoanMonthly": 1701,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 3850,
+        "totalCashNeeded": 43850,
+        "pricePerSqm": 2646,
+        "listPricePerSqm": 2876,
+        "hoitovastikePerSqm": 5.48,
+        "totalInterestPaid": 133596
+      },
+      "liveScore": 61,
+      "maint": {
+        "type": "unknown",
+        "penalty": 4,
+        "badgeText": "? Şirket Belirsiz (-4p)",
+        "pillClass": "pill-yellow",
+        "label": "İlanda belirtilmemiş (emlakçıya sorulmalı)"
+      },
+      "transitMeta": {
+        "railType": "direct_train",
+        "badgeText": "🚆 Direkt Tek Tren",
+        "pillClass": "pill-green",
+        "isDirectRail": true
+      }
+    },
+    {
+      "analysis": {
+        "category_scores": {
+          "apartment_quality": {
+            "reason": "Tek katlı plan, sauna ve geniş bahçe güzel ama dairenin hem yüzeyleri hem banyosu komple tadilat gerektiriyor.",
+            "score": 45
+          },
+          "financial_value": {
+            "reason": "Liste fiyatı 200.000 € düşük görünse de 530,40 €/ay hoitovastike (6,80 €/m²) fahiş düzeyde ve evin içine en az 30.000 € tadilat gerekiyor.",
+            "score": 52
+          },
+          "neighborhood": {
+            "reason": "Itä-Pakila son derece güvenli, sakin, yeşil ve nezih bir aile bölgesi.",
+            "score": 88
+          },
+          "plot_ownership": {
+            "reason": "3.528 m² kendi arsası (oma tontti) Helsinki'de çok değerli ve kira artış riskini sıfırlıyor.",
+            "score": 95
+          },
+          "renovations_building": {
+            "reason": "Salaoja ve pencereler yapılmış ama 1968 orijinal kanalizasyon boruları, yaklaşan çatı değişimi, 2026 cephe tadilatı ve geçmiş su hasarları büyük risk.",
+            "score": 48
+          },
+          "transit_helsinki": {
+            "reason": "Tek tren veya metro bağlantısı yok; merkeze ancak 64/67 numaralı direkt otobüslerle yaklaşık 33 dakikada ulaşılıyor.",
+            "score": 62
+          }
+        },
+        "financials": {
+          "area_sqm": 78,
+          "debt_free_price_eur": 200000,
+          "estimated_extra_heating_monthly_eur": 0,
+          "financial_comment": "2.564 €/m² fiyatı Itä-Pakila gibi bir semt için ilk bakışta ucuz görünse de ev komple iç ve ıslak hacim tadilatı (en az 25.000-40.000 €) istiyor. Üstelik kendi arsası olmasına ve bakımı sakinlerin yapmasına rağmen 6,80 €/m² (530,40 €/ay) hoitovastike aşırı yüksek; toplam aidat 778,44 €/ay ile bütçeyi boğuyor. Fiyat zaten 219.000 €'dan 200.000 €'ya düşmüş; buna rağmen ağır tadilat ihtiyacı ve yüksek aidat yüzünden -%8 pazarlık hedefi (184.000 €) son derece gerçekçi, hatta masrafları kurtarmak için şart.",
+          "hoitovastike_eur": 530.4,
+          "housing_loan_eur": 20120.68,
+          "is_kiinteisto": false,
+          "other_mandatory_monthly_eur": 0,
+          "ownership_form": "Asunto-osakeyhtiö",
+          "parking_fee_note": "Elektrik prizli açık otopark mevcut (ücret ilanda belirtilmemiş)",
+          "plot_rent_included_in_hoitovastike": true,
+          "plot_rent_monthly_eur": 0,
+          "rahoitusvastike_eur": 248.04,
+          "sales_price_eur": 179879.32,
+          "water_fee_fixed_eur": 0,
+          "water_fee_per_person_eur": 0,
+          "water_included": true
+        },
+        "finnish_checks": {
+          "building_units_count": null,
+          "company_rental_income": "Belirtilmemiş (Muhtemelen yok)",
+          "ev_charging_and_parking": "Elektrik prizli (lämmitystolppa) açık otopark mevcut; gerçek EV şarj altyapısı (sähköauton lataus) belirtilmemiş.",
+          "hitas_or_restricted": "no",
+          "lunastuslauseke": "unknown",
+          "nearby_construction_risk": "Yerleşik pientalo bölgesi, büyük ölçekli yüksek katlı inşaat riski düşük.",
+          "putki_method": "Temiz su 2002'de yenilenmiş; pis su boruları 1968 orijinal (2029+ sukitus gündemde)",
+          "structural_notes": "1968 yapımı Siporex (gazbeton) bina; 2012'de A blokta yapısal iyileştirme yapılmış ve 2020/2023 yıllarında farklı dairelerde su hasarları (vesivahinko) yaşanmış. 1994 öncesi yapı olduğu için her türlü tadilatta asbest taraması (asbestikartoitus) zorunlu. Ayrıca ilanda yüzeylerin ve ıslak hacimlerin (banyo/sauna) yenilenmesi gerektiği açıkça yazıyor (20-35 bin € ek masraf). Çatının beşik çatı (harjakatto) olması ve salaoja'nın 2022'de yapılması yapısal açıdan tek teselli.",
+          "structural_risk": "high",
+          "yhtiolaina_notes": "Mevcut yhtiölaina toplam fiyatın sadece %10'u (20.120 €), ancak sitede G ve H dairelerinden bahsedilmesi sitenin küçük (~8-10 daireli) olduğunu gösteriyor. Küçük sitede yaklaşan kanalizasyon ve çatı tadilatları daire başına ağır borç yükü çıkarır.",
+          "yhtiolaina_risk": "medium"
+        },
+        "maintenance": {
+          "company_name": "Yok (Sakinler kendileri yapıyor)",
+          "details": "İlanda bakımın 'Asukkaat itse' olduğu açıkça yazıyor. Yani profesyonel huoltoyhtiö yok; kar küreme (lumityöt), çim biçme ve ortak alan bakımları tamamen ev sahiplerinin sırtında. Bakım işiyle uğraşmak istemeyen alıcı için doğrudan elenme sebebi olabilecek kadar büyük bir eksi.",
+          "label": "Asukkaat itse (Bakım şirketi YOK)",
+          "type": "osakkaat"
+        },
+        "neighborhood": {
+          "demographics_and_reputation": "Ağırlıklı olarak mülk sahibi aileler ve yaşlı yerli nüfus yaşıyor. Sosyal konut oranı çok düşük, Pakilan peruskoulu gibi okullar iyi biliniyor ve semtin Helsinki genelindeki itibarı yüksek.",
+          "negatives": [
+            "Tren veya metro istasyonuna yürüme mesafesinde değil, toplu taşıma sadece otobüse dayalı",
+            "Yakın çevrede büyük market/hizmet çeşitliliği sınırlı (Alepa 775 m, S-Market 1,3 km)"
+          ],
+          "positives": [
+            "Helsinki'nin en güvenli, sakin ve prestijli müstakil/sıra ev bölgelerinden biri",
+            "Sosyal konut ve istasyon çevresi huzursuzluğu yok",
+            "Kendi bahçesi, okul ve kreşlere yürüme mesafesi (400-900 m)"
+          ],
+          "resale_liquidity": "Itä-Pakila adres olarak her zaman alıcı bulur, ancak bu daire gibi 1968 model, bakımsız ve yüksek aidatlı bir rivitalo satılırken sadece tadilat yapmaya hazır dar bir kitleye hitap eder.",
+          "safety_vibe": "Son derece güvenli, sessiz ve huzurlu. Akşamları sokakta alkol/madde kullanan gruplar veya gürültü sorunu yaşanmaz; tam bir banliyö aile mahallesi atmosferi hakim.",
+          "unfiltered_verdict": "Itä-Pakila, Helsinki'nin en sakin, güvenli ve oturmuş müstakil/sıra ev (pientalo) bölgelerinden biridir. Kaotik istasyon meydanı, sorunlu ostari veya yoğun sosyal konut (Heka) problemi burada kesinlikle yoktur. Çocuklu orta-üst gelirli Fin ailelerin ve uzun yıllardır burada yaşayan emeklilerin tercih ettiği, yeşil ve nezih bir mahalledir. Tek gerçek dezavantajı raylı sistemden uzak olması ve günlük hayatta arabaya veya otobüse bağımlı bırakmasıdır."
+        },
+        "plot": {
+          "details": "Site 3.528 m² büyüklüğünde kendi arsasına (oma tontti) sahip. Arsa kirası veya kira sözleşmesi yenileme riski yok; bu, Helsinki'de önemli bir uzun vadeli güvence.",
+          "lease_end_year": null,
+          "redemption_price_eur": null,
+          "risk_level": "low",
+          "type": "oma",
+          "type_label": "Oma tontti (Kendi arsası)"
+        },
+        "property": {
+          "address": "Ohrahuhdantie 3",
+          "area_sqm": 78,
+          "build_year": 1968,
+          "building_type": "Rivitalo",
+          "city": "Helsinki",
+          "condition_label": "Tadilat Gerekli",
+          "district": "Itä-Pakila",
+          "energy_class": "Bilinmiyor (Enerji belgesi yok)",
+          "floor": "1/1 (Yksitasoinen)",
+          "has_balcony": false,
+          "has_elevator": false,
+          "has_sauna": true,
+          "heating_type": "Kaukolämpö",
+          "postal_code": "00680",
+          "rooms_layout": "3h+k+s+wc+piha",
+          "title": "3h+k+s+wc+piha, Itä-Pakila"
+        },
+        "pros": [
+          "Helsinki'nin en güvenli ve nezih aile bölgelerinden Itä-Pakila'da konum",
+          "Kendi arsası (oma tontti) ve kaukolämpö ısınma",
+          "Tek katlı kullanışlı plan, özel sauna ve geniş çitli bahçe/teras",
+          "2019 pencereler ve 2022 salaoja (drenaj) tadilatının yapılmış olması"
+        ],
+        "questions_to_ask": [
+          "Kendi arsası ve bakım şirketi olmamasına rağmen hoitovastike neden 6,80 €/m² (530,40 €/ay) gibi aşırı yüksek bir seviyede; son yılın gelir-gider tablosu (tilinpäätös) nedir?",
+          "2026 cephe sıva/boya, 2029 kanalizasyon sukitus ve yaklaşan çatı yenilemesi için site yönetiminin daire başına tahmini maliyet hesabı nedir?",
+          "Sitede toplam kaç daire var ve 2020/2023'teki su hasarları (vesivahinko) ile 2012'deki A blok yapısal onarımı bu daireyi etkiledi mi?"
+        ],
+        "red_flags": [
+          "Bakım şirketi (huoltoyhtiö) YOK — kar küreme ve bahçe bakımını sakinler kendileri yapıyor",
+          "Kendi arsası olmasına rağmen 530,40 €/ay (6,80 €/m²) aşırı yüksek hoitovastike (toplam 778 €/ay)",
+          "1968 yapımı orijinal kanalizasyon boruları (2029+ sukitus) ve 10 yıl içinde yenilenmesi gereken 1989 yapımı çatı",
+          "Dairenin iç yüzeyleri ve ıslak hacimleri (banyo/sauna) komple tadilat gerektiriyor (asbest riski dahil)",
+          "1968 Siporex bina geçmişinde yapısal müdahale ve 2020/2023 yıllarında su hasarları (vesivahinko) var",
+          "Tek tren/metro bağlantısı yok, sadece otobüs"
+        ],
+        "renovations": {
+          "facade_balcony": {
+            "note": "2026'da sıva tamiratları ve cephe boyası (rappauskorjaukset ja maalaus) planlanıyor.",
+            "status": "planned",
+            "year": "2026"
+          },
+          "overall_risk": "high",
+          "putkiremontti": {
+            "note": "Temiz su boruları 2002'de yenilenmiş ancak 1968 yapımı orijinal pis su (viemäri) boruları duruyor; 2029'da sukitus planlanıyor.",
+            "status": "needed_risk",
+            "year": "2002 (Temiz su) / 2029+ (Kanalizasyon)"
+          },
+          "roof": {
+            "note": "1989'da yenilenmiş, 2026'da yama yapılıyor; 2023 raporu çatının 10 yıl içinde tamamen yenilenmesi gerektiğini belirtiyor.",
+            "status": "needed_risk",
+            "year": "1989"
+          },
+          "summary": "2002'de temiz su boruları, 2019'da pencereler ve 2022'de salaoja (drenaj) yapılmış olması artı. Ancak 1968'den kalma orijinal kanalizasyon boruları (viemärit) için 2029'da sukitus araştırması planlanıyor, 1989 yapımı çatının 10 yıl içinde yenilenmesi gerekiyor ve 2026'da cephe sıva/boya masrafı var. Küçük bir sitede bu tadilatlar daire başına ciddi yeni yhtiölaina bindirecektir.",
+          "upcoming_major": [
+            "2026: Cephe sıva tamiratları ve boya, havalandırma temizliği, kilit yenileme",
+            "2027: Saçak ahşaplarının (räystäslaudoitus) yenilenmesi",
+            "2029+: Kanalizasyon borularının iç kaplaması (viemäreiden sukitus)",
+            "Önümüzdeki 7-10 yıl içinde: Komple çatı yenilemesi"
+          ],
+          "windows_doors": {
+            "note": "Dış kapılar 2011'de, pencereler 2019'da yenilenmiş.",
+            "status": "done",
+            "year": "2019"
+          }
+        },
+        "transit": {
+          "hsl_zone": "AB",
+          "is_direct": true,
+          "is_direct_train": false,
+          "minutes_to_rautatientori": 33,
+          "primary_lines": "64 ve 67 numaralı direkt otobüsler (Rautatientori), 63 (Kamppi)",
+          "rail_type": "bus_only",
+          "station_name": "Saramäentie otobüs durağı (Tren/Metro yok)",
+          "summary": "Yürüyerek ulaşılabilen bir tren veya metro istasyonu yok; tek trenle merkeze gitme hedefini karşılamıyor. 300 m mesafedeki duraktan 64 ve 67 numaralı otobüslerle aktarmasız Rautatientori'ye yaklaşık 30-35 dakikada gidilebiliyor (AB zonu).",
+          "transfers": 0,
+          "walking_minutes": 3
+        },
+        "verdict_summary": "Itä-Pakila konumu ve kendi arsası çok cazip olsa da bakım şirketi olmaması (kar küreme sakinlerde), 6,80 €/m²'lik anormal yüksek aidat, yaklaşan çatı/kanalizasyon masrafları ve evin komple tadilat ihtiyacı bu ilanı ciddi bir bütçe ve zaman tuzağına çeviriyor. Alıcı kar küreme ve tadilatla uğraşmak istemiyorsa kesinlikle pas geçmeli; illa düşünülecekse -%8 pazarlık (184.000 €) bile ancak tüm riskler göze alınırsa mantıklı olur."
+      },
+      "analyzedAt": "2026-12-07T22:05:57.249Z",
+      "costs": {
+        "altKeepCompanyLoanMonthly": 1335,
+        "bankLoanAmount": 144000,
+        "debtFreePrice": 184000,
+        "discountAmountEur": 16000,
+        "discountPct": 8,
+        "effectiveDownPayment": 40000,
+        "extraHeatingMonthly": 0,
+        "extraPlotRentMonthly": 0,
+        "hoitovastike": 530,
+        "hoitovastikePerSqm": 6.8,
+        "housingLoan": 20121,
+        "isKiinteisto": false,
+        "listDebtFreePrice": 200000,
+        "listPricePerSqm": 2564,
+        "listSalesPrice": 179879,
+        "listTotalMonthlyCost": 1249,
+        "monthlySavingsFromNegotiation": 72,
+        "mortgageMonthly": 647,
+        "mortgageStressMonthly": 773,
+        "otherMandatoryMonthly": 0,
+        "params": {
+          "downPayment": 40000,
+          "householdSize": 2,
+          "interestRate": 3.5,
+          "loanYears": 30,
+          "negotiationDiscountPct": 8
+        },
+        "plotRentIncluded": true,
+        "plotRentRaw": 0,
+        "pricePerSqm": 2359,
+        "rahoitusvastike": 248,
+        "salesPrice": 163879,
+        "totalCashNeeded": 42760,
+        "totalInterestPaid": 88785,
+        "totalMonthlyCost": 1177,
+        "totalMonthlyCostStress": 1303,
+        "totalVastikeAndRunning": 530,
+        "transferTaxEur": 2760,
+        "transferTaxRate": 0.015,
+        "waterIncluded": true,
+        "waterMonthly": 0
+      },
+      "createdAt": "2026-12-07T22:05:57.252Z",
+      "id": "home_1796681157252_qllyhq",
+      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/545/2604545/0e76b9541118d347871c0e0e51d244c4/e9a138466febd767c77c3e9d0acd3f1c/ORIGINAL.jpeg",
+      "modelUsed": "Gemini Web (Otomatik)",
+      "normalizedUrl": "https://www.etuovi.com/kohde/55827427",
+      "siteName": "Etuovi",
+      "sources": [],
+      "title": "3h+k+s+wc+piha, Itä-Pakila",
+      "totalScore": 54,
+      "updatedAt": "2026-12-07T22:05:57.252Z",
+      "url": "https://www.etuovi.com/kohde/55827427?haku=M2664315549",
+      "usedGoogleSearch": false,
+      "userNotes": "",
+      "userStatus": "new",
+      "rank": 9,
+      "liveCosts": {
+        "params": {
+          "downPayment": 40000,
+          "loanYears": 30,
+          "interestRate": 3.5,
+          "householdSize": 2,
+          "negotiationDiscountPct": 8
+        },
+        "discountPct": 8,
+        "discountAmountEur": 16000,
+        "listDebtFreePrice": 200000,
+        "listSalesPrice": 179879,
+        "debtFreePrice": 184000,
+        "salesPrice": 163879,
+        "housingLoan": 20121,
+        "effectiveDownPayment": 40000,
+        "bankLoanAmount": 144000,
+        "mortgageMonthly": 647,
+        "mortgageStressMonthly": 773,
+        "hoitovastike": 530,
+        "rahoitusvastike": 248,
+        "waterMonthly": 0,
+        "waterIncluded": true,
+        "extraPlotRentMonthly": 0,
+        "plotRentRaw": 0,
+        "plotRentIncluded": true,
+        "extraHeatingMonthly": 0,
+        "otherMandatoryMonthly": 0,
+        "totalVastikeAndRunning": 530,
+        "totalMonthlyCost": 1177,
+        "listTotalMonthlyCost": 1249,
+        "monthlySavingsFromNegotiation": 72,
+        "totalMonthlyCostStress": 1303,
+        "altKeepCompanyLoanMonthly": 1335,
+        "isKiinteisto": false,
+        "transferTaxRate": 0.015,
+        "transferTaxEur": 2760,
+        "totalCashNeeded": 42760,
+        "pricePerSqm": 2359,
+        "listPricePerSqm": 2564,
+        "hoitovastikePerSqm": 6.8,
+        "totalInterestPaid": 88785
+      },
+      "liveScore": 54,
+      "maint": {
+        "type": "osakkaat",
+        "penalty": 12,
+        "badgeText": "✕ Şirket Yok / Osakkaat (-12p)",
+        "pillClass": "pill-red",
+        "label": "Asukkaat itse (Bakım şirketi YOK)"
+      },
+      "transitMeta": {
+        "railType": "bus_only",
+        "badgeText": "🚌 Sadece Otobüs",
+        "pillClass": "pill-yellow",
+        "isDirectRail": false
+      }
+    }
+  ]
+}
