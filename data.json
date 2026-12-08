@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "updatedAt": "2026-12-07T22:21:03.640Z",
+  "updatedAt": "2026-12-08T20:39:55.826Z",
   "maxSavedListings": 10,
   "finance": {
     "downPayment": 40000,
@@ -2445,193 +2445,193 @@
       "analysis": {
         "category_scores": {
           "apartment_quality": {
-            "reason": "Tek katlı plan, sauna ve geniş bahçe güzel ama dairenin hem yüzeyleri hem banyosu komple tadilat gerektiriyor.",
-            "score": 45
+            "reason": "En üst (5/5) kat, asansörlü, çift cepheli ferah plan, 2022 yüzey yenilemesi ve batıya bakan camlı balkon güçlü artılar; daire içi sauna yok.",
+            "score": 74
           },
           "financial_value": {
-            "reason": "Liste fiyatı 200.000 € düşük görünse de 530,40 €/ay hoitovastike (6,80 €/m²) fahiş düzeyde ve evin içine en az 30.000 € tadilat gerekiyor.",
-            "score": 52
+            "reason": "Liste fiyatı (1.866 €/m²) çok ucuz görünse de yapılmamış putkiremontti ve 2027 tadilatları eklendiğinde gizli maliyet fırlıyor; su ücreti (29 €/kişi) yüksek.",
+            "score": 58
           },
           "neighborhood": {
-            "reason": "Itä-Pakila son derece güvenli, sakin, yeşil ve nezih bir aile bölgesi.",
-            "score": 88
+            "reason": "Itäkeskus'un merkezinde, akşamları huzursuzluk ve sosyal sorunların yoğun olduğu bir lokasyon; değer artışı ve yeniden satış potansiyeli zayıf.",
+            "score": 38
           },
           "plot_ownership": {
-            "reason": "3.528 m² kendi arsası (oma tontti) Helsinki'de çok değerli ve kira artış riskini sıfırlıyor.",
-            "score": 95
+            "reason": "Belediye kiralık arsası (vuokratontti) ve sözleşme 2040 sonunda bitiyor; yenilemede ciddi kira artışı riski var.",
+            "score": 55
           },
           "renovations_building": {
-            "reason": "Salaoja ve pencereler yapılmış ama 1968 orijinal kanalizasyon boruları, yaklaşan çatı değişimi, 2026 cephe tadilatı ve geçmiş su hasarları büyük risk.",
-            "score": 48
+            "reason": "1977 binasında putkiremontti yapılmamış, neredeyse her yıl su hasarı (vesivahinko) yaşanıyor ve 2026–2027'de cephe, temel ve kanalizasyon tadilatları kapıda.",
+            "score": 25
           },
           "transit_helsinki": {
-            "reason": "Tek tren veya metro bağlantısı yok; merkeze ancak 64/67 numaralı direkt otobüslerle yaklaşık 33 dakikada ulaşılıyor.",
-            "score": 62
+            "reason": "Itäkeskus metrosuna 7 dk yürüyüş, M1/M2 ile 0 aktarma direkt Rautatientori (toplam ~22 dk) ve AB zonu.",
+            "score": 97
           }
         },
         "financials": {
-          "area_sqm": 78,
-          "debt_free_price_eur": 200000,
+          "area_sqm": 74.5,
+          "debt_free_price_eur": 139000,
           "estimated_extra_heating_monthly_eur": 0,
-          "financial_comment": "2.564 €/m² fiyatı Itä-Pakila gibi bir semt için ilk bakışta ucuz görünse de ev komple iç ve ıslak hacim tadilatı (en az 25.000-40.000 €) istiyor. Üstelik kendi arsası olmasına ve bakımı sakinlerin yapmasına rağmen 6,80 €/m² (530,40 €/ay) hoitovastike aşırı yüksek; toplam aidat 778,44 €/ay ile bütçeyi boğuyor. Fiyat zaten 219.000 €'dan 200.000 €'ya düşmüş; buna rağmen ağır tadilat ihtiyacı ve yüksek aidat yüzünden -%8 pazarlık hedefi (184.000 €) son derece gerçekçi, hatta masrafları kurtarmak için şart.",
-          "hoitovastike_eur": 530.4,
-          "housing_loan_eur": 20120.68,
+          "financial_comment": "1.866 €/m² liste fiyatı Helsinki için ilk bakışta kelepir görünse de bunun sebebi yapılmamış tesisat yenilemesi (putkiremontti) ve Itäkeskus lokasyonudur; üzerine 40.000–75.000 € arası gelecek tesisat borcu eklendiğinde gerçek maliyet 2.400–2.850 €/m² bandına çıkar. Aidat (5,75 €/m²) sitenin 65.000 €/yıl kira geliri sayesinde makul tutulmuş ancak kişi başı 29 € su ücreti yüksek. Piyasanın durgunluğu ve binadaki ağır tadilat riski nedeniyle -%8 pazarlık hedefi (yaklaşık 128.000 €) oldukça gerçekçi, hatta masaya 120.000–125.000 € bandından oturmak mantıklıdır.",
+          "hoitovastike_eur": 428.38,
+          "housing_loan_eur": 0,
           "is_kiinteisto": false,
           "other_mandatory_monthly_eur": 0,
           "ownership_form": "Asunto-osakeyhtiö",
-          "parking_fee_note": "Elektrik prizli açık otopark mevcut (ücret ilanda belirtilmemiş)",
+          "parking_fee_note": "Belirtilmemiş (Otopark alanı var, aydınlatma yenileniyor)",
           "plot_rent_included_in_hoitovastike": true,
           "plot_rent_monthly_eur": 0,
-          "rahoitusvastike_eur": 248.04,
-          "sales_price_eur": 179879.32,
+          "rahoitusvastike_eur": 0,
+          "sales_price_eur": 139000,
           "water_fee_fixed_eur": 0,
-          "water_fee_per_person_eur": 0,
-          "water_included": true
+          "water_fee_per_person_eur": 29,
+          "water_included": false
         },
         "finnish_checks": {
-          "building_units_count": null,
-          "company_rental_income": "Belirtilmemiş (Muhtemelen yok)",
-          "ev_charging_and_parking": "Elektrik prizli (lämmitystolppa) açık otopark mevcut; gerçek EV şarj altyapısı (sähköauton lataus) belirtilmemiş.",
+          "building_units_count": 113,
+          "company_rental_income": "2025 yılında yaklaşık 65.000 €/yıl kira geliri var (aidatı baskılayan önemli bir artı).",
+          "ev_charging_and_parking": "Otopark aydınlatması 2026'da yenileniyor ancak EV şarj (sähköauton lataus) altyapısı ilanda belirtilmemiş.",
           "hitas_or_restricted": "no",
           "lunastuslauseke": "unknown",
-          "nearby_construction_risk": "Yerleşik pientalo bölgesi, büyük ölçekli yüksek katlı inşaat riski düşük.",
-          "putki_method": "Temiz su 2002'de yenilenmiş; pis su boruları 1968 orijinal (2029+ sukitus gündemde)",
-          "structural_notes": "1968 yapımı Siporex (gazbeton) bina; 2012'de A blokta yapısal iyileştirme yapılmış ve 2020/2023 yıllarında farklı dairelerde su hasarları (vesivahinko) yaşanmış. 1994 öncesi yapı olduğu için her türlü tadilatta asbest taraması (asbestikartoitus) zorunlu. Ayrıca ilanda yüzeylerin ve ıslak hacimlerin (banyo/sauna) yenilenmesi gerektiği açıkça yazıyor (20-35 bin € ek masraf). Çatının beşik çatı (harjakatto) olması ve salaoja'nın 2022'de yapılması yapısal açıdan tek teselli.",
+          "nearby_construction_risk": "Itäkeskus yoğun kentsel dönüşüm ve sıkılaştırma (täydennysrakentaminen) bölgesinde; çevrede yeni imar/inşaat riski orta-yüksek.",
+          "putki_method": "Belirtilmemiş (Henüz yapılmadı)",
+          "structural_notes": "1977 yapımı düz çatılı (tasakatto) beton bina; 1994 öncesi olduğu için her tadilatta asbest testi (asbestikartoitus) zorunlu. Binada kronik su sızıntıları ve duvar süzgeçli (seinäkaivollinen) eski banyolar var; bu dairenin banyosu 2019–2021 paketinde yenilenmediyse su yalıtımı (vesieristys) ömrünü doldurmuş demektir.",
           "structural_risk": "high",
-          "yhtiolaina_notes": "Mevcut yhtiölaina toplam fiyatın sadece %10'u (20.120 €), ancak sitede G ve H dairelerinden bahsedilmesi sitenin küçük (~8-10 daireli) olduğunu gösteriyor. Küçük sitede yaklaşan kanalizasyon ve çatı tadilatları daire başına ağır borç yükü çıkarır.",
-          "yhtiolaina_risk": "medium"
+          "yhtiolaina_notes": "Mevcut site borcu 0 € ve 113 daireli büyük bir site olması mali riski dağıtıyor. Ancak 2026–2027'de başlayacak cephe/temel/kanalizasyon işleri ve olası putkiremontti ile yakın gelecekte yüksek yhtiölaina yüklenmesi kaçınılmaz.",
+          "yhtiolaina_risk": "low"
         },
         "maintenance": {
-          "company_name": "Yok (Sakinler kendileri yapıyor)",
-          "details": "İlanda bakımın 'Asukkaat itse' olduğu açıkça yazıyor. Yani profesyonel huoltoyhtiö yok; kar küreme (lumityöt), çim biçme ve ortak alan bakımları tamamen ev sahiplerinin sırtında. Bakım işiyle uğraşmak istemeyen alıcı için doğrudan elenme sebebi olabilecek kadar büyük bir eksi.",
-          "label": "Asukkaat itse (Bakım şirketi YOK)",
-          "type": "osakkaat"
+          "company_name": "Cosci Tuning Oy",
+          "details": "Kar küreme (lumityöt), bahçe ve bina genel bakımı profesyonel bakım şirketi (Cosci Tuning Oy) tarafından yapılıyor; alıcının üzerine fiziksel bakım yükü binmiyor.",
+          "label": "Huoltoyhtiö (Bakım şirketi var)",
+          "type": "huoltoyhtio"
         },
         "neighborhood": {
-          "demographics_and_reputation": "Ağırlıklı olarak mülk sahibi aileler ve yaşlı yerli nüfus yaşıyor. Sosyal konut oranı çok düşük, Pakilan peruskoulu gibi okullar iyi biliniyor ve semtin Helsinki genelindeki itibarı yüksek.",
+          "demographics_and_reputation": "Göçmen yoğunluğunun Helsinki'de en yüksek olduğu bölgelerden biri; çevrede sosyal konut (Heka) ve kiralık daire oranı fazla. Çocuklu aileler için bölge okullarının akademik itibarı ve sosyal ortamı Helsinki ortalamasının altında kalır.",
           "negatives": [
-            "Tren veya metro istasyonuna yürüme mesafesinde değil, toplu taşıma sadece otobüse dayalı",
-            "Yakın çevrede büyük market/hizmet çeşitliliği sınırlı (Alepa 775 m, S-Market 1,3 km)"
+            "Itäkeskus metro ve Tallinnanaukio çevresinde kronik akşam huzursuzluğu, madde/alkol kullanımı ve güvenlik algısı sorunu",
+            "Bölgenin zayıf itibarı ve düşük sermaye artışı (değer koruma) potansiyeli",
+            "Sosyal konut ve yoğun kiralık stokunun yarattığı yüksek sirkülasyon"
           ],
           "positives": [
-            "Helsinki'nin en güvenli, sakin ve prestijli müstakil/sıra ev bölgelerinden biri",
-            "Sosyal konut ve istasyon çevresi huzursuzluğu yok",
-            "Kendi bahçesi, okul ve kreşlere yürüme mesafesi (400-900 m)"
+            "Itis ve Easton AVM, marketler, sağlık ocağı ve yüzme havuzu 1–7 dakika yürüme mesafesinde",
+            "5. kattan Marjaniemi yönüne açık ve ferah manzara",
+            "Metro (M1/M2) ve Raide-Jokeri (15) ile şehrin her yerine çok hızlı erişim"
           ],
-          "resale_liquidity": "Itä-Pakila adres olarak her zaman alıcı bulur, ancak bu daire gibi 1968 model, bakımsız ve yüksek aidatlı bir rivitalo satılırken sadece tadilat yapmaya hazır dar bir kitleye hitap eder.",
-          "safety_vibe": "Son derece güvenli, sessiz ve huzurlu. Akşamları sokakta alkol/madde kullanan gruplar veya gürültü sorunu yaşanmaz; tam bir banliyö aile mahallesi atmosferi hakim.",
-          "unfiltered_verdict": "Itä-Pakila, Helsinki'nin en sakin, güvenli ve oturmuş müstakil/sıra ev (pientalo) bölgelerinden biridir. Kaotik istasyon meydanı, sorunlu ostari veya yoğun sosyal konut (Heka) problemi burada kesinlikle yoktur. Çocuklu orta-üst gelirli Fin ailelerin ve uzun yıllardır burada yaşayan emeklilerin tercih ettiği, yeşil ve nezih bir mahalledir. Tek gerçek dezavantajı raylı sistemden uzak olması ve günlük hayatta arabaya veya otobüse bağımlı bırakmasıdır."
+          "resale_liquidity": "Düşük-orta likidite. Kendi oturacak orta/üst gelirli alıcılar Itäkeskus'tan uzak durduğu için satışta alıcı kitlesi sınırlıdır; üstüne yaklaşan putkiremontti eklendiğinde gelecekte değer artışı beklemek gerçekçi değil, ancak metro dibi olduğu için kiraya vermek kolaydır.",
+          "safety_vibe": "Gündüzleri kalabalık ve ticari olarak hareketli, ancak akşam ve gece saatlerinde özellikle metro girişi ve Tallinnanaukio tarafında güvenlik hissi zayıflar; gürültü ve sosyal huzursuzluk yüksek.",
+          "unfiltered_verdict": "Itäkeskus, Helsinki'nin en kaotik, gürültülü ve sosyal sorunların en görünür olduğu ulaşım merkezlerinden biridir. Asiakkaankatu 2, Easton ve Itis AVM'lerin hemen dibinde yer alır; günlük alışveriş ve metro erişimi kusursuz olsa da Tallinnanaukio ve metro çevresinde akşamları alkol/madde bağımlılığı, aylaklık ve huzursuzluk sıradan bir manzaradır. Mikrolokasyon olarak dairenin 5. katta olması ve balkonun Marjaniemi/Roihuvuori yönüne (daha sakin ve yeşil müstakil bölge tarafına) bakması nefes aldırır, ancak kapıdan çıktığınız an Itäkeskus'un yoğun ve yorucu temposunun içindesiniz."
         },
         "plot": {
-          "details": "Site 3.528 m² büyüklüğünde kendi arsasına (oma tontti) sahip. Arsa kirası veya kira sözleşmesi yenileme riski yok; bu, Helsinki'de önemli bir uzun vadeli güvence.",
-          "lease_end_year": null,
+          "details": "Arsa Helsinki Belediyesi'nden kiralık ve mevcut kira bedeli (67.731 €/yıl) hoitovastike'ye dahil. Sözleşme 31.12.2040'ta bitiyor; 2035 öncesi acil bir risk olmasa da 14 yıl sonraki yenilemede belediye arsa kirasının ciddi oranda artarak aidatı yukarı çekmesi beklenir.",
+          "lease_end_year": 2040,
           "redemption_price_eur": null,
-          "risk_level": "low",
-          "type": "oma",
-          "type_label": "Oma tontti (Kendi arsası)"
+          "risk_level": "medium",
+          "type": "vuokra",
+          "type_label": "Vuokratontti (Helsinki Belediyesi kiralık arsası)"
         },
         "property": {
-          "address": "Ohrahuhdantie 3",
-          "area_sqm": 78,
-          "build_year": 1968,
-          "building_type": "Rivitalo",
+          "address": "Asiakkaankatu 2",
+          "area_sqm": 74.5,
+          "build_year": 1977,
+          "building_type": "Kerrostalo",
           "city": "Helsinki",
-          "condition_label": "Tadilat Gerekli",
-          "district": "Itä-Pakila",
-          "energy_class": "Bilinmiyor (Enerji belgesi yok)",
-          "floor": "1/1 (Yksitasoinen)",
-          "has_balcony": false,
-          "has_elevator": false,
-          "has_sauna": true,
-          "heating_type": "Kaukolämpö",
-          "postal_code": "00680",
-          "rooms_layout": "3h+k+s+wc+piha",
-          "title": "3h+k+s+wc+piha, Itä-Pakila"
+          "condition_label": "İyi",
+          "district": "Itäkeskus",
+          "energy_class": "E2018",
+          "floor": "5/5 (Asansör var)",
+          "has_balcony": true,
+          "has_elevator": true,
+          "has_sauna": false,
+          "heating_type": "Kaukolämpö (Sulu radyatör)",
+          "postal_code": "00930",
+          "rooms_layout": "3h, k, vh, kph, las.p",
+          "title": "3h+k+vh+kph+las.p, Itäkeskus"
         },
         "pros": [
-          "Helsinki'nin en güvenli ve nezih aile bölgelerinden Itä-Pakila'da konum",
-          "Kendi arsası (oma tontti) ve kaukolämpö ısınma",
-          "Tek katlı kullanışlı plan, özel sauna ve geniş çitli bahçe/teras",
-          "2019 pencereler ve 2022 salaoja (drenaj) tadilatının yapılmış olması"
+          "Itäkeskus metrosuna 7 dk yürüyüşle 0 aktarma direkt Helsinki merkeze ulaşım (AB zonu)",
+          "En üst (5/5) kat, asansörlü, çift cepheli ve 2022'de yüzeyleri yenilenmiş 74,5 m² geniş plan",
+          "Sitenin yıllık ~65.000 € ticari kira geliri sayesinde aidatın makul kalması ve profesyonel bakım şirketi (huoltoyhtiö)",
+          "Easton ve Itis AVM başta olmak üzere tüm günlük hizmetlerin kapının önünde olması"
         ],
         "questions_to_ask": [
-          "Kendi arsası ve bakım şirketi olmamasına rağmen hoitovastike neden 6,80 €/m² (530,40 €/ay) gibi aşırı yüksek bir seviyede; son yılın gelir-gider tablosu (tilinpäätös) nedir?",
-          "2026 cephe sıva/boya, 2029 kanalizasyon sukitus ve yaklaşan çatı yenilemesi için site yönetiminin daire başına tahmini maliyet hesabı nedir?",
-          "Sitede toplam kaç daire var ve 2020/2023'teki su hasarları (vesivahinko) ile 2012'deki A blok yapısal onarımı bu daireyi etkiledi mi?"
+          "2024'teki boru tesisatı durum tespit raporuna (putkiston kuntotutkimus) göre tam putkiremontti tahminen hangi yıl öngörülüyor?",
+          "Bu dairenin banyosu 2019–2021 arasındaki 19 banyolu nem hasarı tadilatında yenilendi mi, yoksa hala eski duvar süzgeçli (seinäkaivo) orijinal banyo mu?",
+          "2026–2027'deki temel, alt döşeme, cephe ve kanalizasyon tadilatlarının bu daireye (74,5 m²) tahmini toplam maliyeti kaç Euro olacak?"
         ],
         "red_flags": [
-          "Bakım şirketi (huoltoyhtiö) YOK — kar küreme ve bahçe bakımını sakinler kendileri yapıyor",
-          "Kendi arsası olmasına rağmen 530,40 €/ay (6,80 €/m²) aşırı yüksek hoitovastike (toplam 778 €/ay)",
-          "1968 yapımı orijinal kanalizasyon boruları (2029+ sukitus) ve 10 yıl içinde yenilenmesi gereken 1989 yapımı çatı",
-          "Dairenin iç yüzeyleri ve ıslak hacimleri (banyo/sauna) komple tadilat gerektiriyor (asbest riski dahil)",
-          "1968 Siporex bina geçmişinde yapısal müdahale ve 2020/2023 yıllarında su hasarları (vesivahinko) var",
-          "Tek tren/metro bağlantısı yok, sadece otobüs"
+          "1977 yapımı binada 49 yıldır putkiremontti (LVIS) yapılmamış olması (37.000–89.000 € gizli maliyet bombası)",
+          "2019–2025 arasında neredeyse her yıl tekrarlanan su hasarları (vesivahinko) ve kanalizasyon çökmesi/tıkanıklığı",
+          "2026–2027'de başlayacak temel, alt döşeme, cephe ve drenaj tadilatlarının yaratacağı yeni site borcu",
+          "Itäkeskus lokasyonunun güvenlik, gürültü ve zayıf yeniden satış (likidite) riski",
+          "2040 sonunda bitecek belediye arsa kirası (vuokratontti) yenileme riski"
         ],
         "renovations": {
           "facade_balcony": {
-            "note": "2026'da sıva tamiratları ve cephe boyası (rappauskorjaukset ja maalaus) planlanıyor.",
+            "note": "2009–2011'de cephe/balkon yenilenmiş ancak 2027 PTS planında tekrar cephe onarımı, derz yenileme ve temel/alt döşeme tadilatı görünüyor.",
             "status": "planned",
-            "year": "2026"
+            "year": "2027"
           },
           "overall_risk": "high",
           "putkiremontti": {
-            "note": "Temiz su boruları 2002'de yenilenmiş ancak 1968 yapımı orijinal pis su (viemäri) boruları duruyor; 2029'da sukitus planlanıyor.",
+            "note": "Yapılmadı (BÜYÜK RİSK!). 1977 binasında sürekli su hasarları ve kanalizasyon tıkanıklıkları yaşanıyor; 500–1.200 €/m² (37.000–89.000 €) maliyet bombası kapıda.",
             "status": "needed_risk",
-            "year": "2002 (Temiz su) / 2029+ (Kanalizasyon)"
+            "year": null
           },
           "roof": {
-            "note": "1989'da yenilenmiş, 2026'da yama yapılıyor; 2023 raporu çatının 10 yıl içinde tamamen yenilenmesi gerektiğini belirtiyor.",
-            "status": "needed_risk",
-            "year": "1989"
+            "note": "2010–2011/2015'te düz çatı (huopakate) yenilenmiş, 2025'te durum tespiti yapılmış.",
+            "status": "done",
+            "year": "2011"
           },
-          "summary": "2002'de temiz su boruları, 2019'da pencereler ve 2022'de salaoja (drenaj) yapılmış olması artı. Ancak 1968'den kalma orijinal kanalizasyon boruları (viemärit) için 2029'da sukitus araştırması planlanıyor, 1989 yapımı çatının 10 yıl içinde yenilenmesi gerekiyor ve 2026'da cephe sıva/boya masrafı var. Küçük bir sitede bu tadilatlar daire başına ciddi yeni yhtiölaina bindirecektir.",
+          "summary": "1977 yapımı binada 49 yıldır kapsamlı tesisat yenilemesi (putkiremontti / LVIS) yapılmamış olması en büyük kırmızı bayraktır. Son yıllarda (2019–2025) neredeyse her yıl birden fazla dairede ve dükkanda su baskını/sızıntı (vesivahinko) yaşanmış, 19 banyo nem hasarı nedeniyle yenilenmiş; 2026–2027'de ise cephe, temel/alt döşeme, kanalizasyon çökmesi ve drenaj gibi pahalı işler sıraya girmiş durumda.",
           "upcoming_major": [
-            "2026: Cephe sıva tamiratları ve boya, havalandırma temizliği, kilit yenileme",
-            "2027: Saçak ahşaplarının (räystäslaudoitus) yenilenmesi",
-            "2029+: Kanalizasyon borularının iç kaplaması (viemäreiden sukitus)",
-            "Önümüzdeki 7-10 yıl içinde: Komple çatı yenilemesi"
+            "2026–2027: Temel, alt döşeme (alapohja), cephe onarımı ve derz yenileme",
+            "2027–2028: Kanalizasyon çökmesi (viemäripainuma) ve yağmur suyu hattı/drenaj (salaoja) onarımları",
+            "2027: Sauna alanlarının tam yenilenmesi ve kilit sisteminin değişimi",
+            "Orta vade (PTS sonrası en büyük risk): 1977 binasında kaçınılmaz kapsamlı putkiremontti (LVIS)"
           ],
           "windows_doors": {
-            "note": "Dış kapılar 2011'de, pencereler 2019'da yenilenmiş.",
+            "note": "2004/2008'de pencereler yenilenmiş; 2027'de conta/ayar bakımı ve eski dış kapıların değişimi planlanıyor.",
             "status": "done",
-            "year": "2019"
+            "year": "2008"
           }
         },
         "transit": {
           "hsl_zone": "AB",
           "is_direct": true,
           "is_direct_train": false,
-          "minutes_to_rautatientori": 33,
-          "primary_lines": "64 ve 67 numaralı direkt otobüsler (Rautatientori), 63 (Kamppi)",
-          "rail_type": "bus_only",
-          "station_name": "Saramäentie otobüs durağı (Tren/Metro yok)",
-          "summary": "Yürüyerek ulaşılabilen bir tren veya metro istasyonu yok; tek trenle merkeze gitme hedefini karşılamıyor. 300 m mesafedeki duraktan 64 ve 67 numaralı otobüslerle aktarmasız Rautatientori'ye yaklaşık 30-35 dakikada gidilebiliyor (AB zonu).",
+          "minutes_to_rautatientori": 22,
+          "primary_lines": "M1 ve M2 Metrosu (0 aktarma direkt Rautatientori) + Raide-Jokeri 15 (8 dk yürüme)",
+          "rail_type": "direct_metro",
+          "station_name": "Itäkeskus metroasema",
+          "summary": "Itäkeskus metro istasyonuna 7 dakika (472 m) düz yürüyüşle ulaşılıyor. Hem M1 hem M2 hatları buradan geçtiği için sefer sıklığı pik saatlerde 2,5 dakikaya kadar düşüyor; 0 aktarmayla yaklaşık 15 dakikada Rautatientori'ye varılıyor (AB bilet bölgesi).",
           "transfers": 0,
-          "walking_minutes": 3
+          "walking_minutes": 7
         },
-        "verdict_summary": "Itä-Pakila konumu ve kendi arsası çok cazip olsa da bakım şirketi olmaması (kar küreme sakinlerde), 6,80 €/m²'lik anormal yüksek aidat, yaklaşan çatı/kanalizasyon masrafları ve evin komple tadilat ihtiyacı bu ilanı ciddi bir bütçe ve zaman tuzağına çeviriyor. Alıcı kar küreme ve tadilatla uğraşmak istemiyorsa kesinlikle pas geçmeli; illa düşünülecekse -%8 pazarlık (184.000 €) bile ancak tüm riskler göze alınırsa mantıklı olur."
+        "verdict_summary": "Ulaşım ve daire planı çok iyi olsa da, 1977 yapımı bu binadaki yapılmamış putkiremontti, kronik su hasarları ve Itäkeskus lokasyonu nedeniyle bu ev 'ucuz görünen pahalı bir risk'tir. Eğer 120.000–128.000 € (-%8 veya daha fazla indirim) bandına çekilmezse ve 50.000+ € gelecek tadilat yükünü göze almıyorsanız pas geçin."
       },
-      "analyzedAt": "2026-12-07T22:05:57.249Z",
+      "analyzedAt": "2026-12-08T20:39:55.772Z",
       "costs": {
-        "altKeepCompanyLoanMonthly": 1335,
-        "bankLoanAmount": 144000,
-        "debtFreePrice": 184000,
-        "discountAmountEur": 16000,
+        "altKeepCompanyLoanMonthly": null,
+        "bankLoanAmount": 87880,
+        "debtFreePrice": 127880,
+        "discountAmountEur": 11120,
         "discountPct": 8,
         "effectiveDownPayment": 40000,
         "extraHeatingMonthly": 0,
         "extraPlotRentMonthly": 0,
-        "hoitovastike": 530,
-        "hoitovastikePerSqm": 6.8,
-        "housingLoan": 20121,
+        "hoitovastike": 428,
+        "hoitovastikePerSqm": 5.75,
+        "housingLoan": 0,
         "isKiinteisto": false,
-        "listDebtFreePrice": 200000,
-        "listPricePerSqm": 2564,
-        "listSalesPrice": 179879,
-        "listTotalMonthlyCost": 1249,
-        "monthlySavingsFromNegotiation": 72,
-        "mortgageMonthly": 647,
-        "mortgageStressMonthly": 773,
+        "listDebtFreePrice": 139000,
+        "listPricePerSqm": 1866,
+        "listSalesPrice": 139000,
+        "listTotalMonthlyCost": 931,
+        "monthlySavingsFromNegotiation": 50,
+        "mortgageMonthly": 395,
+        "mortgageStressMonthly": 472,
         "otherMandatoryMonthly": 0,
         "params": {
           "downPayment": 40000,
@@ -2642,30 +2642,30 @@
         },
         "plotRentIncluded": true,
         "plotRentRaw": 0,
-        "pricePerSqm": 2359,
-        "rahoitusvastike": 248,
-        "salesPrice": 163879,
-        "totalCashNeeded": 42760,
-        "totalInterestPaid": 88785,
-        "totalMonthlyCost": 1177,
-        "totalMonthlyCostStress": 1303,
-        "totalVastikeAndRunning": 530,
-        "transferTaxEur": 2760,
+        "pricePerSqm": 1717,
+        "rahoitusvastike": 0,
+        "salesPrice": 127880,
+        "totalCashNeeded": 41918,
+        "totalInterestPaid": 54183,
+        "totalMonthlyCost": 881,
+        "totalMonthlyCostStress": 958,
+        "totalVastikeAndRunning": 486,
+        "transferTaxEur": 1918,
         "transferTaxRate": 0.015,
-        "waterIncluded": true,
-        "waterMonthly": 0
+        "waterIncluded": false,
+        "waterMonthly": 58
       },
-      "createdAt": "2026-12-07T22:05:57.252Z",
-      "id": "home_1796681157252_qllyhq",
-      "imageUrl": "http://d3ls91xgksobn.cloudfront.net/1280x854,fit,q75,f=webp/etuovimedia/images/property/import/545/2604545/0e76b9541118d347871c0e0e51d244c4/e9a138466febd767c77c3e9d0acd3f1c/ORIGINAL.jpeg",
+      "createdAt": "2026-12-08T20:39:55.778Z",
+      "id": "home_1796762395778_4zct8b",
+      "imageUrl": "https://cdn.asunnot.oikotie.fi/g_bDpzcDnNUUfQr2F8o0G7jqKhw=/full-fit-in/1536x1024/filters:watermark(https://cdn.asunnot.oikotie.fi/iaTBje2arSZdB17zrOD9jfusIlo=/static.asunnot.oikotie.fi/oikotie-watermark.png,24,-24,0):background_color(white):format(jpeg)/ot-real-estate-mediabank-prod/112/572/source/235275211",
       "modelUsed": "Gemini Web (Otomatik)",
-      "normalizedUrl": "https://www.etuovi.com/kohde/55827427",
-      "siteName": "Etuovi",
+      "normalizedUrl": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24790958",
+      "siteName": "Oikotie",
       "sources": [],
-      "title": "3h+k+s+wc+piha, Itä-Pakila",
+      "title": "3h+k+vh+kph+las.p, Itäkeskus",
       "totalScore": 54,
-      "updatedAt": "2026-12-07T22:05:57.252Z",
-      "url": "https://www.etuovi.com/kohde/55827427?haku=M2664315549",
+      "updatedAt": "2026-12-08T20:39:55.778Z",
+      "url": "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/24790958",
       "usedGoogleSearch": false,
       "userNotes": "",
       "userStatus": "new",
@@ -2679,53 +2679,53 @@
           "negotiationDiscountPct": 8
         },
         "discountPct": 8,
-        "discountAmountEur": 16000,
-        "listDebtFreePrice": 200000,
-        "listSalesPrice": 179879,
-        "debtFreePrice": 184000,
-        "salesPrice": 163879,
-        "housingLoan": 20121,
+        "discountAmountEur": 11120,
+        "listDebtFreePrice": 139000,
+        "listSalesPrice": 139000,
+        "debtFreePrice": 127880,
+        "salesPrice": 127880,
+        "housingLoan": 0,
         "effectiveDownPayment": 40000,
-        "bankLoanAmount": 144000,
-        "mortgageMonthly": 647,
-        "mortgageStressMonthly": 773,
-        "hoitovastike": 530,
-        "rahoitusvastike": 248,
-        "waterMonthly": 0,
-        "waterIncluded": true,
+        "bankLoanAmount": 87880,
+        "mortgageMonthly": 395,
+        "mortgageStressMonthly": 472,
+        "hoitovastike": 428,
+        "rahoitusvastike": 0,
+        "waterMonthly": 58,
+        "waterIncluded": false,
         "extraPlotRentMonthly": 0,
         "plotRentRaw": 0,
         "plotRentIncluded": true,
         "extraHeatingMonthly": 0,
         "otherMandatoryMonthly": 0,
-        "totalVastikeAndRunning": 530,
-        "totalMonthlyCost": 1177,
-        "listTotalMonthlyCost": 1249,
-        "monthlySavingsFromNegotiation": 72,
-        "totalMonthlyCostStress": 1303,
-        "altKeepCompanyLoanMonthly": 1335,
+        "totalVastikeAndRunning": 486,
+        "totalMonthlyCost": 881,
+        "listTotalMonthlyCost": 931,
+        "monthlySavingsFromNegotiation": 50,
+        "totalMonthlyCostStress": 958,
+        "altKeepCompanyLoanMonthly": null,
         "isKiinteisto": false,
         "transferTaxRate": 0.015,
-        "transferTaxEur": 2760,
-        "totalCashNeeded": 42760,
-        "pricePerSqm": 2359,
-        "listPricePerSqm": 2564,
-        "hoitovastikePerSqm": 6.8,
-        "totalInterestPaid": 88785
+        "transferTaxEur": 1918,
+        "totalCashNeeded": 41918,
+        "pricePerSqm": 1717,
+        "listPricePerSqm": 1866,
+        "hoitovastikePerSqm": 5.75,
+        "totalInterestPaid": 54183
       },
       "liveScore": 54,
       "maint": {
-        "type": "osakkaat",
-        "penalty": 12,
-        "badgeText": "✕ Şirket Yok / Osakkaat (-12p)",
-        "pillClass": "pill-red",
-        "label": "Asukkaat itse (Bakım şirketi YOK)"
+        "type": "huoltoyhtio",
+        "penalty": 0,
+        "badgeText": "✓ Huoltoyhtiö",
+        "pillClass": "pill-green",
+        "label": "Huoltoyhtiö (Bakım şirketi var)"
       },
       "transitMeta": {
-        "railType": "bus_only",
-        "badgeText": "🚌 Sadece Otobüs",
-        "pillClass": "pill-yellow",
-        "isDirectRail": false
+        "railType": "direct_metro",
+        "badgeText": "🚇 Direkt Metro",
+        "pillClass": "pill-green",
+        "isDirectRail": true
       }
     }
   ]
